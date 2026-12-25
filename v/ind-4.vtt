@@ -1,172 +1,172 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.078
+00:00:00.000 --> 00:00:02.452
 The graph of flux and the graph of emf.
 
-00:00:02.418 --> 00:00:07.530
+00:00:02.792 --> 00:00:07.904
 You will learn how to get one from the other, for a coil, a falling magnet, and a generator.
 
-00:00:08.700 --> 00:00:12.921
+00:00:09.074 --> 00:00:13.974
 The emf is minus the gradient of the graph of flux linkage against time.
 
-00:00:13.341 --> 00:00:16.040
+00:00:14.394 --> 00:00:17.511
 Where the flux graph is steep, the emf is large.
 
-00:00:16.379 --> 00:00:19.044
+00:00:17.851 --> 00:00:20.960
 Where it is flat, the emf is zero, at any height.
 
-00:00:19.464 --> 00:00:22.740
+00:00:21.380 --> 00:00:25.070
 A straight rising line gives a constant negative emf.
 
-00:00:23.080 --> 00:00:26.182
+00:00:25.410 --> 00:00:28.998
 A straight falling line gives a constant positive emf.
 
-00:00:26.602 --> 00:00:30.435
+00:00:29.418 --> 00:00:33.750
 The area under the emf graph equals the change in flux linkage.
 
-00:00:31.605 --> 00:00:34.879
+00:00:34.920 --> 00:00:38.194
 A coil moves at constant speed through a region of field.
 
-00:00:35.219 --> 00:00:37.913
+00:00:38.534 --> 00:00:41.738
 Outside the field there is no flux, and no emf.
 
-00:00:38.333 --> 00:00:41.240
+00:00:42.158 --> 00:00:45.065
 While it enters, the area in the field grows steadily.
 
-00:00:41.580 --> 00:00:44.574
+00:00:45.405 --> 00:00:48.821
 The flux rises steadily, so the emf is constant.
 
-00:00:44.994 --> 00:00:49.289
+00:00:49.241 --> 00:00:53.536
 Fully inside, the flux has its maximum value, but it does not change.
 
-00:00:49.629 --> 00:00:50.775
+00:00:53.876 --> 00:00:55.241
 The emf is zero.
 
-00:00:51.195 --> 00:00:53.355
+00:00:55.661 --> 00:00:57.821
 While it leaves, the flux falls steadily.
 
-00:00:53.695 --> 00:00:56.521
+00:00:58.161 --> 00:01:01.513
 The emf is constant again, with the opposite sign.
 
-00:00:57.691 --> 00:01:01.363
+00:01:02.683 --> 00:01:06.850
 Do not write that the emf is largest when the flux is largest.
 
-00:01:01.703 --> 00:01:05.569
+00:01:07.190 --> 00:01:11.599
 The emf depends on how fast the flux changes, not on its size.
 
-00:01:06.739 --> 00:01:08.251
+00:01:12.769 --> 00:01:14.281
 A magnet falls through a coil.
 
-00:01:08.591 --> 00:01:10.107
+00:01:14.621 --> 00:01:16.541
 This is the graph of the emf.
 
-00:01:14.639 --> 00:01:20.007
+00:01:20.669 --> 00:01:26.037
 The two pulses have opposite signs, because the flux first increases and then decreases.
 
-00:01:20.427 --> 00:01:25.053
+00:01:26.457 --> 00:01:31.083
 The second pulse is taller and narrower, because the magnet is faster when it leaves.
 
-00:01:25.473 --> 00:01:30.692
+00:01:31.503 --> 00:01:36.722
 The two areas are equal, because the flux linkage rises and falls by the same amount.
 
-00:01:31.862 --> 00:01:35.591
+00:01:37.892 --> 00:01:41.621
 In an AC generator, a coil rotates in a magnetic field.
 
-00:01:35.931 --> 00:01:40.027
+00:01:41.961 --> 00:01:46.684
 It gives an alternating emf, which changes direction every half turn.
 
-00:01:40.447 --> 00:01:45.057
+00:01:47.104 --> 00:01:52.069
 When the flux is at its maximum, its graph is flat there, so the emf is zero.
 
-00:01:45.477 --> 00:01:49.878
+00:01:52.489 --> 00:01:57.465
 When the flux is zero, its graph is steepest, so the emf has its maximum.
 
-00:01:51.048 --> 00:01:53.175
+00:01:58.635 --> 00:02:01.198
 The maximum emf is N B A omega.
 
-00:01:53.595 --> 00:01:57.990
+00:02:01.618 --> 00:02:06.013
 Omega is the angular speed, two pi f, in radians per second.
 
-00:01:58.410 --> 00:02:03.841
+00:02:06.433 --> 00:02:12.454
 If the coil turns twice as fast, the maximum emf doubles, and the frequency doubles too.
 
-00:02:05.011 --> 00:02:07.729
+00:02:13.624 --> 00:02:16.341
 A transformer has two coils on one iron core.
 
-00:02:08.069 --> 00:02:10.874
+00:02:16.682 --> 00:02:19.487
 It changes the size of an alternating voltage.
 
-00:02:11.294 --> 00:02:15.184
+00:02:19.906 --> 00:02:23.796
 An alternating current in the primary coil makes a changing field.
 
-00:02:15.524 --> 00:02:19.227
+00:02:24.136 --> 00:02:27.839
 The iron core carries the changing flux through the secondary coil.
 
-00:02:19.567 --> 00:02:21.183
+00:02:28.179 --> 00:02:30.064
 So an emf is induced in it.
 
-00:02:22.353 --> 00:02:25.875
+00:02:31.234 --> 00:02:34.756
 The voltages have the same ratio as the numbers of turns.
 
-00:02:26.295 --> 00:02:29.775
+00:02:35.176 --> 00:02:38.657
 Without energy losses, the power is the same on both sides.
 
-00:02:30.195 --> 00:02:32.997
+00:02:39.077 --> 00:02:41.879
 With steady direct current, the flux is constant.
 
-00:02:33.337 --> 00:02:35.526
+00:02:42.219 --> 00:02:44.834
 So there is no emf in the secondary coil.
 
-00:02:35.946 --> 00:02:40.127
+00:02:45.254 --> 00:02:49.435
 The core is made of thin insulated sheets, to reduce eddy currents.
 
-00:02:41.297 --> 00:02:42.910
+00:02:50.605 --> 00:02:52.218
 Exam question, part a.
 
-00:02:43.250 --> 00:02:53.082
+00:02:52.558 --> 00:03:02.390
 A coil of two hundred turns, with an area of thirty square centimetres, turns fifty times per second in a field of 0.050 tesla.
 
-00:02:53.422 --> 00:02:54.795
+00:03:02.730 --> 00:03:04.549
 Find the maximum emf.
 
-00:02:55.215 --> 00:02:57.009
+00:03:04.969 --> 00:03:06.763
 Change the area to square metres.
 
-00:02:57.429 --> 00:02:59.122
+00:03:07.183 --> 00:03:08.876
 Use two pi f N B A.
 
-00:02:59.462 --> 00:03:02.006
+00:03:09.216 --> 00:03:12.228
 The maximum emf is 9.4 volts.
 
-00:03:02.926 --> 00:03:03.662
+00:03:13.148 --> 00:03:13.884
 Part b.
 
-00:03:04.002 --> 00:03:10.901
+00:03:14.224 --> 00:03:21.123
 A transformer with one thousand primary turns changes 230 volts to 11.5 volts.
 
-00:03:11.241 --> 00:03:16.960
+00:03:21.463 --> 00:03:27.182
 Find the number of secondary turns, and the primary current for a secondary current of two amperes.
 
-00:03:17.380 --> 00:03:20.217
+00:03:27.602 --> 00:03:30.439
 The turns have the same ratio as the voltages.
 
-00:03:20.557 --> 00:03:22.540
+00:03:30.779 --> 00:03:32.762
 So there are fifty secondary turns.
 
-00:03:22.960 --> 00:03:24.906
+00:03:33.182 --> 00:03:35.128
 The power is the same on both sides.
 
-00:03:25.246 --> 00:03:28.618
+00:03:35.468 --> 00:03:38.840
 The primary current is 0.10 amperes.
 
-00:03:29.788 --> 00:03:30.467
+00:03:40.010 --> 00:03:40.689
 Remember:
 
-00:03:30.687 --> 00:03:34.039
+00:03:40.909 --> 00:03:44.934
 the emf is minus the gradient of the flux linkage graph.
 
-00:03:34.459 --> 00:03:38.914
+00:03:45.354 --> 00:03:50.859
 Maximum flux gives zero emf, and zero flux gives the maximum emf.
 
-00:03:39.334 --> 00:03:43.234
+00:03:51.279 --> 00:03:55.179
 In a transformer, the voltages have the same ratio as the turns.
