@@ -170,6 +170,7 @@ ol.st>li{margin-bottom:12px}
 svg.nf text{paint-order:stroke;stroke:var(--cell);stroke-width:5px;stroke-linejoin:round}svg.nf .tw,svg.nf .tb{stroke:none}
 .model svg .small{font-size:15px}.read div{font-size:.875rem}
 .qq .scroll table{font-size:.8rem}.qq :is(th,td){padding:7px 4px}
+.film{margin:0 0 22px}.film>b{display:block;margin-bottom:8px}.film video{display:block;width:100%;max-height:70vh;border-radius:18px;background:#100d1c;aspect-ratio:9/14}.film a{display:inline-block;padding:10px 0}
 </style>
 </head>
 <body>
@@ -968,7 +969,7 @@ function learn() {
 function unit(u) {
   const les = LES.filter(l => l.u === u);
   app.innerHTML = `<a class="back" href="#learn">Learn</a><div class="hero" style="--topic:${COL[u.id]}">${art(u.id)}</div><h1>${u.name}</h1><p class="note">${u.sub}</p>
-  <ul class="list">${les.map((l, i) => { const r = S.les[l.id]; return row('#lesson-' + l.id, `<i class="dot ${r ? 'done' : 'todo'}">${r ? '✓' : i + 1}</i>`, l.name, r ? `${r.ok} of ${r.n} right first time` : `About ${l.min} min${S.at[l.id] ? ', started' : ''}`); }).join('')}</ul>`;
+  <ul class="list">${les.map((l, i) => { const r = S.les[l.id]; return row('#lesson-' + l.id, `<i class="dot ${r ? 'done' : 'todo'}">${r ? '✓' : i + 1}</i>`, l.name, r ? `${r.ok} of ${r.n} right first time` : `About ${l.min} min${S.at[l.id] ? ', started' : ''}${VIDEOS[l.id] ? ', with video' : ''}`); }).join('')}</ul>`;
   const can = tpl('can-' + u.id);
   if (can.firstElementChild) {
     app.insertAdjacentHTML('beforeend', '<h2>I can…</h2><p class="note">Tick a line only when you can do it on paper without looking.</p>');
@@ -993,6 +994,8 @@ function ask(page, z, head, done) {
   });
 }
 
+const VIDEOS = {'efield-1': '4:59', 'grav-1': '4:23', 'grav-2': '4:40'};   // lesson id: length
+const film = l => VIDEOS[l.id] ? `<div class="film"><b>Lesson video, ${VIDEOS[l.id]}</b><video controls playsinline preload="none" poster="v/${l.id}.jpg" src="v/${l.id}.mp4"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video><p class="note">Needs internet. <a href="v/${l.id}.mp4" download="${l.name.replace(/[^\w ]/g, '')}.mp4">Download it</a> to watch it offline.</p></div>` : '';
 function lesson(l) {
   const c = tpl('l-' + l.id), pages = $$('section', c).map(s => s.innerHTML);
   const qs = l.qs, steps = [...pages.map(p => ({ p })), ...qs.map(z => ({ z }))], total = steps.length;
@@ -1009,7 +1012,7 @@ function lesson(l) {
     save();
     const s = steps[i];
     go.hidden = !!s.z; go.textContent = i === pages.length - 1 ? 'Quick questions' : 'Continue'; go.onclick = next;
-    if (s.p) { page.innerHTML = s.p; $$('.model', page).forEach(model); return; }
+    if (s.p) { page.innerHTML = (i ? '' : film(l)) + s.p; $$('.model', page).forEach(model); return; }
     const z = s.z, first = !s.again;
     ask(page, z, first ? `Question ${i - pages.length + 1} of ${qs.length}` : 'One more try', good => {
       if (good) { right++; if (first) ok++; } else { grade(z, 1); steps.push({ z, again: true }); }

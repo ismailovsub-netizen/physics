@@ -1,0 +1,253 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.785
+Newton's law of gravitation, and gravitational field strength.
+
+00:00:04.125 --> 00:00:10.372
+You will learn how to calculate the force between two masses, and the value of g at any distance from a planet.
+
+00:00:11.542 --> 00:00:13.652
+Every mass attracts every other mass.
+
+00:00:14.072 --> 00:00:16.976
+The force on each mass points towards the other mass.
+
+00:00:17.316 --> 00:00:20.985
+The two forces are equal in size and opposite in direction.
+
+00:00:21.325 --> 00:00:24.313
+This is true even if one mass is much larger.
+
+00:00:24.733 --> 00:00:27.928
+r is the distance between the centres of the two masses.
+
+00:00:28.348 --> 00:00:31.492
+When the masses are closer together, the force is larger.
+
+00:00:31.832 --> 00:00:33.885
+When they are further apart, it is smaller.
+
+00:00:34.305 --> 00:00:36.461
+This is Newton's law of gravitation:
+
+00:00:36.681 --> 00:00:41.247
+the force is G times big M times small m, divided by r squared.
+
+00:00:42.167 --> 00:00:43.323
+Look at each symbol.
+
+00:00:43.743 --> 00:00:47.288
+F is the gravitational force on each mass, in newtons.
+
+00:00:47.628 --> 00:00:51.038
+Big M and small m are the two masses, in kilograms.
+
+00:00:51.378 --> 00:00:54.313
+r is the distance between their centres, in metres.
+
+00:00:54.733 --> 00:01:00.764
+And G is the gravitational constant, 6.67 times ten to the minus eleven.
+
+00:01:01.104 --> 00:01:02.810
+It is in your formula booklet.
+
+00:01:03.980 --> 00:01:06.209
+The force is proportional to each mass.
+
+00:01:06.549 --> 00:01:08.746
+If one mass doubles, the force doubles.
+
+00:01:09.166 --> 00:01:12.145
+The distance is squared, and it is in the denominator.
+
+00:01:12.485 --> 00:01:14.348
+This is called an inverse-square law.
+
+00:01:14.768 --> 00:01:16.711
+At a distance r, the force is F.
+
+00:01:17.051 --> 00:01:19.582
+At twice the distance, it is a quarter of F.
+
+00:01:19.922 --> 00:01:22.316
+At three times the distance, it is a ninth.
+
+00:01:22.736 --> 00:01:23.771
+Two times further:
+
+00:01:23.991 --> 00:01:25.362
+divide by two squared.
+
+00:01:25.702 --> 00:01:26.829
+Three times further:
+
+00:01:27.049 --> 00:01:28.447
+divide by three squared.
+
+00:01:29.617 --> 00:01:32.437
+Objects are often near a planet, not far from it.
+
+00:01:32.777 --> 00:01:35.854
+A sphere attracts as if all its mass were at its centre.
+
+00:01:36.274 --> 00:01:42.004
+So for an object at a height h above the surface, r is the radius of the planet plus the height.
+
+00:01:42.424 --> 00:01:44.515
+Always calculate this distance first.
+
+00:01:45.685 --> 00:01:50.201
+A field is a region in which an object feels a force without being touched.
+
+00:01:50.541 --> 00:01:53.366
+Around every mass there is a gravitational field.
+
+00:01:53.786 --> 00:01:56.229
+Put a small test mass at a point in this field.
+
+00:01:56.569 --> 00:01:58.380
+It feels a force towards the planet.
+
+00:01:58.800 --> 00:02:04.063
+The gravitational field strength, g, is the force per unit mass on that test mass.
+
+00:02:04.403 --> 00:02:05.638
+Per unit mass means:
+
+00:02:05.858 --> 00:02:07.053
+for each kilogram.
+
+00:02:07.473 --> 00:02:09.481
+Its unit is newton per kilogram.
+
+00:02:09.821 --> 00:02:10.898
+g is a vector:
+
+00:02:11.118 --> 00:02:12.574
+it points towards the planet.
+
+00:02:13.744 --> 00:02:17.079
+The weight of an object is the gravitational force on it.
+
+00:02:17.419 --> 00:02:19.759
+So m g equals Newton's formula.
+
+00:02:20.178 --> 00:02:21.867
+Small m is on both sides.
+
+00:02:22.207 --> 00:02:22.951
+Cancel it.
+
+00:02:23.371 --> 00:02:25.915
+The mass of the object is not in the result.
+
+00:02:26.255 --> 00:02:30.684
+So without air resistance, all objects fall with the same acceleration.
+
+00:02:31.104 --> 00:02:33.499
+At the surface, r is the radius R.
+
+00:02:33.839 --> 00:02:35.633
+This value is called g zero.
+
+00:02:36.803 --> 00:02:38.775
+g is also an inverse-square law.
+
+00:02:39.115 --> 00:02:41.234
+Its largest value is at the surface.
+
+00:02:41.574 --> 00:02:45.699
+At a distance of two R from the centre, g is a quarter of g zero.
+
+00:02:46.119 --> 00:02:47.680
+At three R, it is a ninth.
+
+00:02:48.100 --> 00:02:49.533
+Divide the two formulas.
+
+00:02:49.873 --> 00:02:53.787
+G M cancels, and you get the ratio of g to g zero.
+
+00:02:54.957 --> 00:02:57.393
+Around the whole planet the field is radial.
+
+00:02:57.733 --> 00:02:59.229
+The lines point to the centre.
+
+00:02:59.569 --> 00:03:03.057
+Far away the lines are further apart, so the field is weaker.
+
+00:03:03.477 --> 00:03:06.778
+In a small region near the ground, the field is uniform.
+
+00:03:07.118 --> 00:03:12.979
+The lines are parallel and equally spaced, so g has the same size and direction everywhere.
+
+00:03:14.149 --> 00:03:16.156
+Do not use the height h in the formula.
+
+00:03:16.496 --> 00:03:18.281
+Use the distance from the centre.
+
+00:03:18.701 --> 00:03:20.724
+Also change kilometres to metres.
+
+00:03:21.064 --> 00:03:26.628
+One hundred and fifty kilometres is 0.15 times ten to the six metres.
+
+00:03:27.048 --> 00:03:29.602
+And do not forget to square r on your calculator.
+
+00:03:30.772 --> 00:03:31.823
+Exam question.
+
+00:03:32.163 --> 00:03:37.653
+A probe of two thousand kilograms is one hundred and fifty kilometres above the Moon's surface.
+
+00:03:37.993 --> 00:03:41.281
+Calculate the force on it, and then g at the Moon's surface.
+
+00:03:41.701 --> 00:03:42.375
+Part a.
+
+00:03:42.715 --> 00:03:44.469
+First the distance from the centre:
+
+00:03:44.689 --> 00:03:49.238
+the radius plus the height, 1.89 times ten to the six metres.
+
+00:03:49.658 --> 00:03:51.850
+Write the formula, and put in the numbers.
+
+00:03:52.270 --> 00:03:57.299
+The force is 2.74 times ten to the three newtons, towards the Moon's centre.
+
+00:03:58.219 --> 00:03:58.955
+Part b.
+
+00:03:59.295 --> 00:04:02.027
+At the surface, r is the radius of the Moon.
+
+00:04:02.447 --> 00:04:03.485
+Put in the numbers.
+
+00:04:03.825 --> 00:04:06.500
+g is 1.62 newtons per kilogram.
+
+00:04:06.920 --> 00:04:07.477
+Check:
+
+00:04:07.697 --> 00:04:11.909
+this is about one sixth of the value on Earth, so the answer is reasonable.
+
+00:04:13.079 --> 00:04:13.758
+Remember:
+
+00:04:13.978 --> 00:04:16.856
+the gravitational force is an inverse-square law.
+
+00:04:17.276 --> 00:04:19.099
+g is the force per unit mass.
+
+00:04:19.519 --> 00:04:22.455
+Radial around a planet, uniform near the ground.

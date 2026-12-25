@@ -1,0 +1,256 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.621
+Orbits and Kepler's third law.
+
+00:00:01.961 --> 00:00:06.546
+You will learn how to calculate the speed, the period and the height of a satellite.
+
+00:00:07.716 --> 00:00:10.772
+A satellite moves around the Earth in a circular orbit.
+
+00:00:11.112 --> 00:00:12.454
+Its speed is constant.
+
+00:00:12.874 --> 00:00:15.977
+But the direction of its velocity changes all the time.
+
+00:00:16.317 --> 00:00:20.044
+A changing velocity means that the satellite accelerates.
+
+00:00:20.384 --> 00:00:23.707
+This acceleration points towards the centre of the circle.
+
+00:00:24.127 --> 00:00:29.327
+The only force on the satellite is gravity, and gravity also points towards the centre.
+
+00:00:29.747 --> 00:00:34.514
+The resultant force towards the centre of a circle is called the centripetal force.
+
+00:00:34.854 --> 00:00:37.684
+Here, gravity provides the centripetal force.
+
+00:00:38.854 --> 00:00:40.583
+What happens if gravity stops?
+
+00:00:40.923 --> 00:00:44.173
+There is no force, so the velocity no longer changes.
+
+00:00:44.513 --> 00:00:48.037
+The satellite continues in a straight line, along the tangent.
+
+00:00:48.457 --> 00:00:50.617
+So gravity does not keep the speed going.
+
+00:00:50.957 --> 00:00:52.372
+It changes the direction.
+
+00:00:53.542 --> 00:00:54.820
+Start from the principle:
+
+00:00:55.040 --> 00:00:57.368
+gravity provides the centripetal force.
+
+00:00:57.788 --> 00:01:00.707
+The centripetal force is m v squared over r.
+
+00:01:01.047 --> 00:01:06.077
+The gravitational force is G times big M times small m, over r squared.
+
+00:01:06.497 --> 00:01:08.872
+Big M is the mass of the planet in the middle.
+
+00:01:09.212 --> 00:01:11.530
+Small m is the mass of the satellite.
+
+00:01:11.870 --> 00:01:14.070
+It is on both sides, so it cancels.
+
+00:01:14.490 --> 00:01:16.260
+Multiply both sides by r.
+
+00:01:16.600 --> 00:01:17.953
+Then take the square root.
+
+00:01:18.373 --> 00:01:20.396
+This is a standard proof in the pre-Bac.
+
+00:01:20.736 --> 00:01:22.689
+Always begin it with the first line:
+
+00:01:22.909 --> 00:01:25.238
+gravity provides the centripetal force.
+
+00:01:26.408 --> 00:01:28.732
+Look at two satellites around the same planet.
+
+00:01:29.152 --> 00:01:31.642
+r is under the square root in the denominator.
+
+00:01:31.982 --> 00:01:34.159
+A larger orbit gives a lower speed.
+
+00:01:34.579 --> 00:01:37.250
+The mass of the satellite is not in the formula.
+
+00:01:37.590 --> 00:01:41.498
+A light and a heavy satellite in the same orbit have the same speed.
+
+00:01:41.918 --> 00:01:47.205
+If you divide the formula for one satellite by the formula for the other, G M cancels.
+
+00:01:47.545 --> 00:01:49.737
+This gives the ratio of the two speeds.
+
+00:01:50.907 --> 00:01:54.703
+The period, capital T, is the time for one complete orbit.
+
+00:01:55.123 --> 00:01:56.491
+Kepler's third law says:
+
+00:01:56.711 --> 00:02:02.578
+for everything that orbits the same body, r cubed divided by T squared has the same value.
+
+00:02:02.998 --> 00:02:08.243
+A planet further out has a longer path and a lower speed, so its period is much longer.
+
+00:02:09.413 --> 00:02:11.318
+Use the speed formula from before.
+
+00:02:11.738 --> 00:02:16.590
+In one period, the satellite travels the circumference of the circle, two pi r.
+
+00:02:16.930 --> 00:02:19.543
+So its speed is two pi r divided by T.
+
+00:02:19.963 --> 00:02:22.423
+Square this and put it into the first formula.
+
+00:02:22.843 --> 00:02:25.989
+Multiply by r and divide by four pi squared.
+
+00:02:26.409 --> 00:02:30.858
+The right-hand side contains only G and the mass of the central body.
+
+00:02:31.198 --> 00:02:33.366
+So it is the same for all its satellites.
+
+00:02:34.536 --> 00:02:36.524
+Test the law with three moons of Jupiter.
+
+00:02:36.864 --> 00:02:40.139
+The table gives the radius and the period of each orbit.
+
+00:02:40.559 --> 00:02:44.118
+For each moon, calculate r cubed divided by T squared.
+
+00:02:44.458 --> 00:02:47.271
+The result is 24.0 every time.
+
+00:02:47.611 --> 00:02:49.288
+So these moons obey the law.
+
+00:02:49.708 --> 00:02:53.453
+For a comparison like this, the units do not have to be SI units.
+
+00:02:53.793 --> 00:02:55.932
+They only have to be the same in every row.
+
+00:02:57.102 --> 00:03:01.617
+A geostationary satellite always stays above the same point on the Earth.
+
+00:03:02.037 --> 00:03:04.285
+This is the view from above the North Pole.
+
+00:03:04.625 --> 00:03:08.840
+The satellite and the red point turn through the same angle in the same time.
+
+00:03:09.260 --> 00:03:10.732
+Three conditions are needed.
+
+00:03:11.072 --> 00:03:12.914
+The orbit is above the equator.
+
+00:03:13.254 --> 00:03:17.251
+The satellite moves from west to east, like the rotation of the Earth.
+
+00:03:17.591 --> 00:03:19.679
+And its period is twenty-four hours.
+
+00:03:20.849 --> 00:03:25.418
+Do not write that gravity and the centripetal force both act on the satellite.
+
+00:03:25.758 --> 00:03:26.894
+There is one force:
+
+00:03:27.114 --> 00:03:27.819
+gravity.
+
+00:03:28.159 --> 00:03:30.137
+It provides the centripetal force.
+
+00:03:30.557 --> 00:03:34.408
+In calculations, r is the distance from the centre of the planet.
+
+00:03:34.748 --> 00:03:37.079
+So add the radius of the planet to the height.
+
+00:03:37.499 --> 00:03:39.187
+And change the period to seconds.
+
+00:03:40.357 --> 00:03:41.713
+Now an exam question.
+
+00:03:42.053 --> 00:03:45.758
+A spacecraft orbits the Moon once every two and a half hours.
+
+00:03:46.098 --> 00:03:48.104
+Calculate its height above the surface.
+
+00:03:48.524 --> 00:03:50.490
+First, change the time to seconds.
+
+00:03:50.830 --> 00:03:53.404
+Two and a half hours is nine thousand seconds.
+
+00:03:53.824 --> 00:03:57.835
+The question connects a period and a distance, so use Kepler's third law.
+
+00:03:58.175 --> 00:04:00.163
+Rearrange it to find r cubed.
+
+00:04:00.583 --> 00:04:01.621
+Put in the numbers.
+
+00:04:02.041 --> 00:04:06.070
+r cubed is 1.006 times ten to the nineteen.
+
+00:04:06.990 --> 00:04:08.151
+Take the cube root.
+
+00:04:08.491 --> 00:04:12.103
+r is 2.159 times ten to the six metres.
+
+00:04:12.523 --> 00:04:15.376
+This is the distance from the Moon's centre, not the height.
+
+00:04:15.796 --> 00:04:17.487
+Subtract the Moon's radius.
+
+00:04:17.827 --> 00:04:23.702
+The height is 4.19 times ten to the five metres, about four hundred and twenty kilometres.
+
+00:04:24.872 --> 00:04:26.093
+Remember three things.
+
+00:04:26.433 --> 00:04:28.761
+Gravity provides the centripetal force.
+
+00:04:29.101 --> 00:04:30.549
+From this you get the speed.
+
+00:04:30.969 --> 00:04:36.164
+Kepler's third law connects the radius and the period, for everything around the same body.
+
+00:04:36.584 --> 00:04:39.598
+r is measured from the centre, and T is in seconds.
