@@ -18,182 +18,182 @@ They move with the rod, so the magnetic force pushes them along the rod.
 00:00:22.811 --> 00:00:25.986
 One end becomes positive, and the other end negative.
 
-00:00:26.326 --> 00:00:28.078
+00:00:26.326 --> 00:00:28.437
 So there is an emf between the ends.
 
-00:00:28.498 --> 00:00:30.572
+00:00:28.857 --> 00:00:31.212
 The emf is B times L times v.
 
-00:00:30.992 --> 00:00:33.083
+00:00:31.632 --> 00:00:33.723
 L is the length of the rod in the field.
 
-00:00:33.423 --> 00:00:36.016
+00:00:34.063 --> 00:00:36.656
 v is the speed at ninety degrees to the field.
 
-00:00:36.436 --> 00:00:42.154
+00:00:37.076 --> 00:00:43.290
 If the rod moves parallel to the field lines, it does not cut any lines, and the emf is zero.
 
-00:00:43.324 --> 00:00:47.478
+00:00:44.460 --> 00:00:48.614
 In the time delta t, the rod moves a distance v times delta t.
 
-00:00:47.898 --> 00:00:50.655
+00:00:49.034 --> 00:00:51.791
 It sweeps the area L times v times delta t.
 
-00:00:51.075 --> 00:00:53.793
+00:00:52.211 --> 00:00:54.929
 The flux through this area is B times the area.
 
-00:00:54.213 --> 00:00:55.209
+00:00:55.349 --> 00:00:56.345
 Faraday's law:
 
-00:00:55.429 --> 00:00:56.881
+00:00:56.565 --> 00:00:58.017
 divide by delta t.
 
-00:00:57.221 --> 00:00:59.799
+00:00:58.357 --> 00:01:00.935
 Delta t cancels, and U is B L v.
 
-00:01:00.969 --> 00:01:04.250
+00:01:02.105 --> 00:01:05.386
 The magnetic force on a charge in the rod is B q v.
 
-00:01:04.590 --> 00:01:06.340
+00:01:05.726 --> 00:01:07.476
 It pushes charges to the ends.
 
-00:01:06.760 --> 00:01:11.556
+00:01:07.896 --> 00:01:12.692
 The charges at the ends make an electric field in the rod, which pushes the other way.
 
-00:01:11.896 --> 00:01:13.368
+00:01:13.032 --> 00:01:14.504
 Its size is U over L.
 
-00:01:13.788 --> 00:01:16.456
+00:01:14.924 --> 00:01:17.592
 Charges collect until the two forces balance.
 
-00:01:16.796 --> 00:01:19.365
+00:01:17.932 --> 00:01:20.501
 The charge cancels, and U is B L v.
 
-00:01:20.535 --> 00:01:23.268
+00:01:21.671 --> 00:01:24.404
 When a motion causes a current, use the right hand.
 
-00:01:23.608 --> 00:01:27.055
+00:01:24.744 --> 00:01:28.191
 Hold the thumb and two fingers at ninety degrees to each other.
 
-00:01:27.475 --> 00:01:29.824
+00:01:28.611 --> 00:01:30.960
 The thumb shows the motion of the conductor.
 
-00:01:30.164 --> 00:01:31.852
+00:01:31.300 --> 00:01:32.988
 The first finger shows the field.
 
-00:01:32.192 --> 00:01:35.361
+00:01:33.328 --> 00:01:36.497
 The second finger shows the induced conventional current.
 
-00:01:35.781 --> 00:01:39.428
+00:01:36.917 --> 00:01:40.564
 The second finger points to the end of the rod that becomes positive.
 
-00:01:40.631 --> 00:01:42.876
+00:01:41.767 --> 00:01:44.012
 A current is given, and you need the force:
 
-00:01:43.096 --> 00:01:43.924
+00:01:44.232 --> 00:01:45.060
 left hand.
 
-00:01:44.264 --> 00:01:46.629
+00:01:45.399 --> 00:01:47.765
 A motion is given, and you need the current:
 
-00:01:46.849 --> 00:01:47.629
+00:01:47.985 --> 00:01:48.765
 right hand.
 
-00:01:48.799 --> 00:01:50.349
+00:01:49.935 --> 00:01:51.485
 A rod moves on two rails.
 
-00:01:50.689 --> 00:01:53.033
+00:01:51.825 --> 00:01:54.169
 The rails and a resistor close the circuit.
 
-00:02:14.899 --> 00:02:17.705
+00:02:16.035 --> 00:02:19.212
 The motion induces an emf, and a current flows.
 
-00:02:18.125 --> 00:02:20.265
+00:02:19.631 --> 00:02:21.771
 Now the rod carries a current in a field.
 
-00:02:20.605 --> 00:02:22.416
+00:02:22.111 --> 00:02:23.922
 So a force B I L acts on it.
 
-00:02:22.756 --> 00:02:25.528
+00:02:24.262 --> 00:02:27.034
 By Lenz's law, this force opposes the motion.
 
-00:02:25.947 --> 00:02:30.879
+00:02:27.454 --> 00:02:32.386
 To keep the speed constant, you must pull with an equal force in the direction of motion.
 
-00:02:32.049 --> 00:02:36.578
+00:02:33.556 --> 00:02:38.085
 If the rod starts from rest with a constant acceleration, v is a times t.
 
-00:02:36.918 --> 00:02:38.390
+00:02:38.425 --> 00:02:39.897
 So U is B L a t.
 
-00:02:38.730 --> 00:02:41.901
+00:02:40.237 --> 00:02:43.408
 The graph of U against t is a straight line through zero.
 
-00:02:43.071 --> 00:02:47.128
+00:02:44.578 --> 00:02:48.635
 The force that you need is not in the direction of the magnetic force.
 
-00:02:47.468 --> 00:02:49.652
+00:02:48.975 --> 00:02:51.159
 The magnetic force is against the motion.
 
-00:02:49.992 --> 00:02:52.194
+00:02:51.499 --> 00:02:53.701
 Your pull is in the direction of motion.
 
-00:02:53.364 --> 00:02:54.415
+00:02:54.871 --> 00:02:55.922
 Exam question.
 
-00:02:54.755 --> 00:03:05.747
+00:02:56.262 --> 00:03:07.254
 A rod of length 0.40 metres moves at 2.5 metres per second along rails, in a field of 0.30 tesla at ninety degrees.
 
-00:03:06.087 --> 00:03:08.968
+00:03:07.594 --> 00:03:10.475
 The resistance is 0.60 ohms.
 
-00:03:09.308 --> 00:03:12.666
+00:03:10.815 --> 00:03:14.618
 Find the emf, the current, and the force for constant speed.
 
-00:03:13.086 --> 00:03:13.760
+00:03:15.038 --> 00:03:15.712
 Part a.
 
-00:03:14.100 --> 00:03:15.481
+00:03:16.052 --> 00:03:17.657
 The emf is B L v.
 
-00:03:15.821 --> 00:03:17.859
+00:03:17.997 --> 00:03:20.035
 It is 0.30 volts.
 
-00:03:18.279 --> 00:03:19.015
+00:03:20.455 --> 00:03:21.191
 Part b.
 
-00:03:19.355 --> 00:03:20.955
+00:03:21.531 --> 00:03:23.131
 The current is U over R.
 
-00:03:21.295 --> 00:03:23.521
+00:03:23.471 --> 00:03:25.697
 It is 0.50 amperes.
 
-00:03:24.441 --> 00:03:25.188
+00:03:26.617 --> 00:03:27.364
 Part c.
 
-00:03:25.528 --> 00:03:26.885
+00:03:27.704 --> 00:03:29.061
 The force is B I L.
 
-00:03:27.225 --> 00:03:31.483
+00:03:29.401 --> 00:03:33.659
 It is 0.060 newtons, in the direction of motion.
 
-00:03:31.903 --> 00:03:32.945
+00:03:34.079 --> 00:03:35.121
 Check with the power.
 
-00:03:33.285 --> 00:03:40.228
+00:03:35.461 --> 00:03:42.404
 Force times speed is 0.15 watts, and U times I is also 0.15 watts.
 
-00:03:40.568 --> 00:03:43.464
+00:03:42.744 --> 00:03:45.640
 The work that you do becomes electrical energy.
 
-00:03:44.634 --> 00:03:45.313
+00:03:46.810 --> 00:03:47.489
 Remember:
 
-00:03:45.533 --> 00:03:48.889
+00:03:47.709 --> 00:03:51.419
 a rod that cuts field lines has an emf of B L v.
 
-00:03:49.309 --> 00:03:52.253
+00:03:51.839 --> 00:03:54.783
 Use the right hand when a motion causes a current.
 
-00:03:52.673 --> 00:03:56.336
+00:03:55.203 --> 00:03:58.866
 The magnetic force on the rod is B I L, against the motion.
