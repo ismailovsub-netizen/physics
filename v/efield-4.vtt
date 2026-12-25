@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.530
+Deflection between plates.
+
+00:00:01.870 --> 00:00:07.853
+You will learn why a beam of electrons bends in an electric field, and how to calculate how far it moves.
+
+00:00:09.023 --> 00:00:11.902
+An electron enters between two charged plates.
+
+00:00:12.242 --> 00:00:13.965
+It moves parallel to the plates.
+
+00:00:14.385 --> 00:00:16.136
+Look at the two directions separately.
+
+00:00:16.476 --> 00:00:18.328
+Along the plates there is no force.
+
+00:00:18.668 --> 00:00:21.998
+So the velocity along the plates, v x, stays constant.
+
+00:00:22.418 --> 00:00:25.936
+Across the plates there is a constant electric force, e E.
+
+00:00:26.276 --> 00:00:30.110
+The electron is negative, so the force points to the positive plate.
+
+00:00:30.530 --> 00:00:33.355
+A constant force gives a constant acceleration.
+
+00:00:33.775 --> 00:00:38.451
+One direction has constant velocity, and the other has constant acceleration.
+
+00:00:38.791 --> 00:00:40.126
+The path is a parabola.
+
+00:00:40.546 --> 00:00:47.297
+After the plates there is no field and no force, so the electron continues in a straight line at constant speed.
+
+00:00:48.467 --> 00:00:53.706
+The deflection, y, is the sideways distance that the electron moves between the plates.
+
+00:00:54.046 --> 00:00:55.636
+L is the length of the plates.
+
+00:00:56.056 --> 00:00:57.423
+First, along the plates:
+
+00:00:57.643 --> 00:01:00.961
+the time is the length divided by the constant velocity.
+
+00:01:01.381 --> 00:01:02.814
+Second, across the plates:
+
+00:01:03.034 --> 00:01:06.538
+force is q times E, and force is also m times a.
+
+00:01:06.878 --> 00:01:09.223
+So the acceleration is q E over m.
+
+00:01:09.643 --> 00:01:13.397
+The electron has no velocity across the plates when it enters.
+
+00:01:13.737 --> 00:01:15.659
+So y is one half a t squared.
+
+00:01:16.079 --> 00:01:18.217
+Put in the acceleration and the time.
+
+00:01:18.637 --> 00:01:20.798
+This is the formula for the deflection.
+
+00:01:21.218 --> 00:01:25.909
+In the exam, you usually calculate t, then a, then y, one after the other.
+
+00:01:27.079 --> 00:01:28.197
+Look at the formula.
+
+00:01:28.537 --> 00:01:31.164
+A larger field gives a larger deflection.
+
+00:01:31.584 --> 00:01:38.746
+A higher speed gives a much smaller deflection, because the speed is squared and the electron spends less time in the field.
+
+00:01:39.166 --> 00:01:43.474
+A particle with the same charge but a larger mass is deflected less.
+
+00:01:44.644 --> 00:01:48.422
+When the electron leaves the plates, it has two velocity components.
+
+00:01:48.762 --> 00:01:50.095
+v x has not changed.
+
+00:01:50.435 --> 00:01:53.086
+v y is the acceleration times the time.
+
+00:01:53.506 --> 00:01:55.832
+Use Pythagoras to find the total speed.
+
+00:01:56.252 --> 00:01:59.362
+The tangent of the angle is v y over v x.
+
+00:02:00.532 --> 00:02:02.157
+Do not confuse the two lengths.
+
+00:02:02.577 --> 00:02:04.776
+Capital L is the length of the plates.
+
+00:02:05.116 --> 00:02:06.171
+It gives the time.
+
+00:02:06.511 --> 00:02:08.852
+Small d is the distance between the plates.
+
+00:02:09.192 --> 00:02:10.243
+It gives the field.
+
+00:02:10.663 --> 00:02:12.166
+You can ignore gravity here.
+
+00:02:12.506 --> 00:02:21.045
+For an electron, the weight is about ten to the minus twenty-nine newtons, and the electric force is about ten to the minus fifteen newtons.
+
+00:02:22.215 --> 00:02:23.266
+Exam question.
+
+00:02:23.606 --> 00:02:31.993
+Electrons at 1.2 times ten to the seven metres per second enter midway between two plates that are ten centimetres long.
+
+00:02:32.333 --> 00:02:35.129
+The field is two thousand four hundred volts per metre.
+
+00:02:35.469 --> 00:02:37.551
+They just reach the edge of the upper plate.
+
+00:02:37.891 --> 00:02:39.696
+Find the distance between the plates.
+
+00:02:40.116 --> 00:02:41.232
+Start with the time.
+
+00:02:41.572 --> 00:02:47.120
+Length divided by speed is 8.33 times ten to the minus nine seconds.
+
+00:02:47.540 --> 00:02:50.029
+Next the acceleration, e E over m.
+
+00:02:50.369 --> 00:02:54.797
+It is 4.22 times ten to the fourteen metres per second squared.
+
+00:02:55.716 --> 00:02:58.137
+Now the deflection, one half a t squared.
+
+00:02:58.477 --> 00:03:01.172
+It is 0.0146 metres.
+
+00:03:01.592 --> 00:03:03.284
+The electrons started in the middle.
+
+00:03:03.624 --> 00:03:06.182
+So y is half of the distance between the plates.
+
+00:03:06.602 --> 00:03:08.374
+The distance is two times y:
+
+00:03:08.594 --> 00:03:12.673
+0.029 metres, or 2.9 centimetres.
+
+00:03:13.843 --> 00:03:14.522
+Remember:
+
+00:03:14.742 --> 00:03:17.124
+along the plates the velocity is constant.
+
+00:03:17.464 --> 00:03:18.604
+This gives the time.
+
+00:03:19.024 --> 00:03:21.810
+Across the plates the acceleration is constant.
+
+00:03:22.150 --> 00:03:23.594
+This gives the deflection.
+
+00:03:24.014 --> 00:03:27.938
+The path is a parabola between the plates and a straight line after them.

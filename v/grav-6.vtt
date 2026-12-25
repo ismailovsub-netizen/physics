@@ -1,0 +1,169 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.328
+A full exam question on gravitation.
+
+00:00:02.668 --> 00:00:03.846
+It has five parts.
+
+00:00:04.186 --> 00:00:08.383
+Pause after each part, solve it on paper, and then compare each step.
+
+00:00:09.552 --> 00:00:17.430
+A spacecraft of five hundred kilograms leaves the Moon's surface and enters a circular orbit at a height of one hundred kilometres.
+
+00:00:17.850 --> 00:00:20.333
+The mass and the radius of the Moon are given.
+
+00:00:21.503 --> 00:00:22.177
+Part a.
+
+00:00:22.517 --> 00:00:26.509
+Show that the orbital speed is the square root of G M over r.
+
+00:00:26.849 --> 00:00:27.709
+Three marks.
+
+00:00:29.329 --> 00:00:31.658
+Gravity provides the centripetal force.
+
+00:00:31.997 --> 00:00:33.909
+This sentence earns the first mark.
+
+00:00:34.329 --> 00:00:35.687
+Write both formulas.
+
+00:00:36.107 --> 00:00:39.394
+Cancel m, multiply by r, and take the square root.
+
+00:00:40.564 --> 00:00:41.300
+Part b.
+
+00:00:41.640 --> 00:00:43.540
+Calculate the speed and the period.
+
+00:00:45.160 --> 00:00:46.914
+First the distance from the centre:
+
+00:00:47.134 --> 00:00:48.412
+radius plus height.
+
+00:00:48.832 --> 00:00:50.932
+Put this into the formula from part a.
+
+00:00:51.272 --> 00:00:55.514
+The speed is 1.63 times ten to the three metres per second.
+
+00:00:55.934 --> 00:00:59.032
+The period is the circumference divided by the speed.
+
+00:00:59.372 --> 00:01:04.021
+It is 7.08 times ten to the three seconds, about two hours.
+
+00:01:05.191 --> 00:01:05.938
+Part c.
+
+00:01:06.278 --> 00:01:09.721
+How much energy is needed to lift the spacecraft to this height?
+
+00:01:11.341 --> 00:01:13.048
+Calculate G M m once:
+
+00:01:13.268 --> 00:01:16.297
+2.451 times ten to the fifteen.
+
+00:01:16.717 --> 00:01:19.650
+The potential energy at the surface, and in the orbit.
+
+00:01:20.070 --> 00:01:21.435
+Final minus initial.
+
+00:01:21.775 --> 00:01:25.557
+The result is 7.7 times ten to the seven joules.
+
+00:01:26.727 --> 00:01:27.510
+Part d.
+
+00:01:27.850 --> 00:01:30.959
+What is the total energy, including the orbital speed?
+
+00:01:32.579 --> 00:01:35.841
+In the orbit, the spacecraft also has kinetic energy.
+
+00:01:36.181 --> 00:01:39.479
+In a circular orbit this is G M m over two r.
+
+00:01:39.899 --> 00:01:41.529
+Add the energy from part c.
+
+00:01:41.869 --> 00:01:45.054
+The total is 7.4 times ten to the eight joules.
+
+00:01:45.474 --> 00:01:46.795
+Compare the two parts.
+
+00:01:47.135 --> 00:01:50.738
+Most of the energy gives the spacecraft its speed, not its height.
+
+00:01:51.908 --> 00:01:52.658
+Part e.
+
+00:01:52.998 --> 00:01:54.882
+A part of the spacecraft detaches.
+
+00:01:55.222 --> 00:01:56.520
+Does the period change?
+
+00:01:58.140 --> 00:02:02.995
+In the first equation, the mass of the spacecraft is on both sides, so it cancels.
+
+00:02:03.415 --> 00:02:08.822
+So the speed and the period depend only on the Moon's mass and the radius of the orbit.
+
+00:02:09.242 --> 00:02:10.669
+The period stays the same.
+
+00:02:11.839 --> 00:02:13.045
+Two short questions.
+
+00:02:13.385 --> 00:02:13.988
+First:
+
+00:02:14.208 --> 00:02:18.343
+what is the escape velocity, written with the potential V at the surface?
+
+00:02:21.263 --> 00:02:23.184
+V is minus G M over R.
+
+00:02:23.524 --> 00:02:30.012
+So two G M over R is minus two V, and the escape velocity is the square root of minus two V.
+
+00:02:30.932 --> 00:02:31.570
+Second:
+
+00:02:31.790 --> 00:02:37.690
+between a planet and its moon, g is zero at 0.75 of the distance from the planet.
+
+00:02:38.030 --> 00:02:39.791
+What is the ratio of the masses?
+
+00:02:42.710 --> 00:02:45.061
+At that point the two field strengths are equal.
+
+00:02:45.402 --> 00:02:49.654
+So the ratio of the masses is the ratio of the distances, squared.
+
+00:02:49.994 --> 00:02:52.481
+The planet has nine times the mass of the moon.
+
+00:02:53.650 --> 00:02:55.357
+Remember for exam questions:
+
+00:02:55.577 --> 00:02:57.337
+write the physics principle first.
+
+00:02:57.756 --> 00:03:00.969
+Convert to SI units, and use the distance from the centre.
+
+00:03:01.389 --> 00:03:05.560
+When you subtract two almost equal energies, keep four or five figures.

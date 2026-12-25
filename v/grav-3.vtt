@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.948
+Gravitational potential energy.
+
+00:00:02.288 --> 00:00:08.016
+You will learn how to calculate the energy that is needed to move a mass, near a planet and far from it.
+
+00:00:09.186 --> 00:00:16.439
+Gravitational potential energy is the energy that an object has because of its position in a gravitational field.
+
+00:00:16.859 --> 00:00:22.336
+To lift an object at constant speed, you need an upward force equal to its weight, m g.
+
+00:00:22.676 --> 00:00:24.506
+You move it through a height delta h.
+
+00:00:25.256 --> 00:00:26.999
+Work is force times distance.
+
+00:00:27.339 --> 00:00:29.565
+This work is stored as potential energy.
+
+00:00:29.985 --> 00:00:38.281
+Use this formula only when delta h is very small compared with the radius of the planet, because it assumes that g is constant.
+
+00:00:39.451 --> 00:00:42.737
+When g changes with the distance, you need another formula:
+
+00:00:42.957 --> 00:00:45.529
+E p equals minus G M m over r.
+
+00:00:45.949 --> 00:00:49.555
+It is the work done to bring the mass m from infinity to that point.
+
+00:00:49.975 --> 00:00:51.246
+Why is it negative?
+
+00:00:51.586 --> 00:00:55.103
+The potential energy is chosen to be zero at infinity.
+
+00:00:55.523 --> 00:01:00.073
+Gravity pulls the mass in, so it loses potential energy when it moves closer.
+
+00:01:00.493 --> 00:01:04.500
+It starts at zero and loses energy, so the value is below zero.
+
+00:01:05.670 --> 00:01:07.974
+This is the graph of the potential energy.
+
+00:01:08.314 --> 00:01:11.288
+It increases towards zero when r increases.
+
+00:01:11.708 --> 00:01:16.389
+To move a mass from r one to r two, you need the difference between the two values.
+
+00:01:16.809 --> 00:01:20.694
+Delta E p is the final value minus the initial value.
+
+00:01:21.114 --> 00:01:23.242
+Take out the common factor G M m.
+
+00:01:23.662 --> 00:01:26.858
+When the mass moves up, the answer is always positive.
+
+00:01:27.198 --> 00:01:28.421
+Use this as a check.
+
+00:01:29.591 --> 00:01:33.264
+Do not lose a minus sign when you subtract a negative number.
+
+00:01:33.604 --> 00:01:34.893
+Put brackets around it.
+
+00:01:35.313 --> 00:01:37.523
+Do not use m g h for a satellite.
+
+00:01:37.863 --> 00:01:41.202
+At a height of hundreds of kilometres, g is not constant.
+
+00:01:41.622 --> 00:01:46.092
+And r is measured from the centre, so add the radius of the planet to the height.
+
+00:01:47.262 --> 00:01:48.313
+Exam question.
+
+00:01:48.653 --> 00:01:56.082
+Find the energy that is needed to lift a satellite of two hundred kilograms from the ground to a height of three hundred kilometres.
+
+00:01:56.502 --> 00:01:59.324
+The final distance is the radius plus the height.
+
+00:01:59.664 --> 00:02:02.971
+6.67 times ten to the six metres.
+
+00:02:03.391 --> 00:02:05.620
+G M m appears in both energies.
+
+00:02:05.960 --> 00:02:07.581
+Calculate it once and keep it.
+
+00:02:08.001 --> 00:02:09.568
+On the ground, r is R.
+
+00:02:09.908 --> 00:02:15.580
+The potential energy is minus 1.2502 times ten to the ten joules.
+
+00:02:16.000 --> 00:02:21.639
+At the final height, it is minus 1.1940 times ten to the ten joules.
+
+00:02:22.559 --> 00:02:23.575
+Now subtract:
+
+00:02:23.795 --> 00:02:25.159
+final minus initial.
+
+00:02:25.578 --> 00:02:28.820
+The energy is 5.6 times ten to the eight joules.
+
+00:02:29.160 --> 00:02:32.500
+It is positive, as expected for a movement upwards.
+
+00:02:32.920 --> 00:02:34.871
+The two energies are almost equal.
+
+00:02:35.211 --> 00:02:38.986
+So keep four or five figures in each one before you subtract.
+
+00:02:39.406 --> 00:02:43.820
+With m g h you would get 5.9 times ten to the eight joules.
+
+00:02:44.160 --> 00:02:47.102
+This is too large, because g decreases with height.
+
+00:02:48.272 --> 00:02:48.951
+Remember:
+
+00:02:49.171 --> 00:02:51.800
+near the surface, use m g delta h.
+
+00:02:52.220 --> 00:02:55.524
+Far from the surface, use minus G M m over r.
+
+00:02:55.864 --> 00:02:59.042
+It is zero at infinity and negative everywhere else.
+
+00:02:59.462 --> 00:03:03.409
+For a movement, calculate final minus initial, with brackets.

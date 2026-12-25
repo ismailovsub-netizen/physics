@@ -1,0 +1,202 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.419
+Accelerating charges.
+
+00:00:01.759 --> 00:00:10.034
+You will learn how to calculate the speed of a particle that is accelerated by an electric field, and how the charge of the electron was measured.
+
+00:00:11.204 --> 00:00:13.467
+This is an electron gun, in a vacuum.
+
+00:00:13.807 --> 00:00:16.192
+The heated cathode releases electrons.
+
+00:00:16.532 --> 00:00:17.981
+The anode is positive.
+
+00:00:18.321 --> 00:00:20.544
+The potential difference between them is U.
+
+00:00:20.964 --> 00:00:23.333
+The field points from the anode to the cathode.
+
+00:00:23.673 --> 00:00:27.669
+The electron is negative, so the force on it points towards the anode.
+
+00:00:28.089 --> 00:00:29.604
+The electron accelerates.
+
+00:00:29.944 --> 00:00:34.206
+After the anode there is no field, so it continues at a constant speed.
+
+00:00:34.626 --> 00:00:39.622
+A charge q that crosses a potential difference U gains the energy q times U.
+
+00:00:40.792 --> 00:00:42.070
+Start from the principle:
+
+00:00:42.290 --> 00:00:46.077
+the work done by the field equals the gain in kinetic energy.
+
+00:00:46.497 --> 00:00:47.602
+The work is q U.
+
+00:00:47.942 --> 00:00:51.744
+If the charge starts at rest, the gain is one half m v squared.
+
+00:00:52.164 --> 00:00:54.548
+Multiply by two and divide by m.
+
+00:00:54.888 --> 00:00:56.241
+Then take the square root.
+
+00:00:56.661 --> 00:01:02.096
+q is the size of the charge in coulombs, U is in volts, and m is in kilograms.
+
+00:01:02.516 --> 00:01:07.287
+If the particle already moves when it enters the field, add its first kinetic energy.
+
+00:01:08.457 --> 00:01:11.148
+Between parallel plates the field is uniform:
+
+00:01:11.368 --> 00:01:12.520
+E is U over d.
+
+00:01:12.940 --> 00:01:16.071
+The force is q times E, so it is q U over d.
+
+00:01:16.491 --> 00:01:18.020
+Newton's second law says:
+
+00:01:18.240 --> 00:01:20.665
+force equals mass times acceleration.
+
+00:01:21.005 --> 00:01:22.008
+Divide by m.
+
+00:01:22.428 --> 00:01:27.467
+This acceleration is constant, so you can use the formulas for constant acceleration.
+
+00:01:28.637 --> 00:01:33.926
+Millikan measured the charge of the electron with small charged oil drops between two plates.
+
+00:01:34.346 --> 00:01:35.980
+The weight pulls the drop down.
+
+00:01:36.320 --> 00:01:41.173
+He changed the potential difference until the electric force up was equal to the weight.
+
+00:01:41.513 --> 00:01:43.110
+Then the drop stayed at rest.
+
+00:01:43.530 --> 00:01:47.281
+The upper plate is positive and the force on the drop is upwards.
+
+00:01:47.621 --> 00:01:49.652
+So the charge of the drop is negative.
+
+00:01:50.572 --> 00:01:53.339
+The drop is at rest, so the two forces are equal.
+
+00:01:53.759 --> 00:01:55.398
+Replace E by U over d.
+
+00:01:55.738 --> 00:01:57.229
+Then make q the subject.
+
+00:01:57.649 --> 00:02:05.072
+Every charge that he measured was a whole number times 1.60 times ten to the minus nineteen coulombs.
+
+00:02:05.492 --> 00:02:07.777
+So electric charge comes in units of e.
+
+00:02:08.117 --> 00:02:12.741
+The drop has one extra electron, or two, or three, but never one and a half.
+
+00:02:13.911 --> 00:02:17.492
+Do not put an energy in electronvolts into the speed formula.
+
+00:02:17.912 --> 00:02:20.645
+Use the charge in coulombs and U in volts.
+
+00:02:20.985 --> 00:02:23.118
+Or first change the energy to joules.
+
+00:02:24.287 --> 00:02:25.338
+Exam question.
+
+00:02:25.678 --> 00:02:34.186
+Electrons leave a cathode at rest and reach the anode, four centimetres away, at 1.2 times ten to the seven metres per second.
+
+00:02:34.527 --> 00:02:37.269
+Then they travel twelve centimetres at constant speed.
+
+00:02:37.609 --> 00:02:41.385
+Calculate the accelerating potential difference, and the total time.
+
+00:02:41.805 --> 00:02:42.479
+Part a.
+
+00:02:42.819 --> 00:02:45.931
+The work done equals the gain in kinetic energy.
+
+00:02:46.271 --> 00:02:47.521
+Make U the subject.
+
+00:02:47.941 --> 00:02:48.979
+Put in the numbers.
+
+00:02:49.319 --> 00:02:51.174
+U is four hundred and ten volts.
+
+00:02:52.094 --> 00:02:52.830
+Part b.
+
+00:02:53.170 --> 00:02:58.090
+From cathode to anode the acceleration is constant and the first speed is zero.
+
+00:02:58.430 --> 00:03:01.161
+So the average speed is half of the final speed.
+
+00:03:01.581 --> 00:03:03.720
+After the anode the speed is constant.
+
+00:03:04.140 --> 00:03:05.256
+Add the two times.
+
+00:03:05.596 --> 00:03:09.887
+The total is 1.67 times ten to the minus eight seconds.
+
+00:03:11.057 --> 00:03:13.336
+A second question, on Millikan's drop.
+
+00:03:13.676 --> 00:03:16.785
+The mass, the distance and the potential difference are given.
+
+00:03:17.125 --> 00:03:20.145
+Find the charge and the number of extra electrons.
+
+00:03:20.565 --> 00:03:23.717
+The forces balance, so q is m g d over U.
+
+00:03:24.137 --> 00:03:28.378
+The charge is 3.2 times ten to the minus nineteen coulombs.
+
+00:03:28.798 --> 00:03:29.816
+Divide by e.
+
+00:03:30.156 --> 00:03:31.924
+There are two extra electrons.
+
+00:03:33.094 --> 00:03:33.773
+Remember:
+
+00:03:33.993 --> 00:03:38.340
+a charge that crosses a potential difference U gains the energy q U.
+
+00:03:38.760 --> 00:03:41.413
+Between plates the acceleration is constant.
+
+00:03:41.833 --> 00:03:45.510
+In Millikan's experiment the electric force balances the weight.

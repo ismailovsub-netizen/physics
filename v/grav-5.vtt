@@ -1,0 +1,220 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.524
+Gravitational potential.
+
+00:00:01.864 --> 00:00:07.217
+You will learn what it is, how to read g from a graph, and where the fields of two bodies cancel.
+
+00:00:08.387 --> 00:00:10.793
+Potential energy belongs to an object.
+
+00:00:11.133 --> 00:00:13.287
+Potential belongs to a point in the field:
+
+00:00:13.507 --> 00:00:17.333
+it is the potential energy of each kilogram that you place there.
+
+00:00:17.753 --> 00:00:24.725
+The gravitational potential, V, is the work done per unit mass to bring a small mass from infinity to that point.
+
+00:00:25.145 --> 00:00:27.438
+Divide the potential energy by the mass.
+
+00:00:27.778 --> 00:00:29.699
+V is minus G M over r.
+
+00:00:30.119 --> 00:00:32.100
+Its unit is joule per kilogram.
+
+00:00:32.440 --> 00:00:33.417
+It is a scalar.
+
+00:00:33.757 --> 00:00:36.935
+It is zero at infinity and negative everywhere else.
+
+00:00:37.355 --> 00:00:41.648
+To move a mass m between two points, the work is m times delta V.
+
+00:00:42.818 --> 00:00:46.519
+Near two bodies, calculate the potential of each one, and add them.
+
+00:00:46.939 --> 00:00:49.726
+Potential is a scalar, so it has no direction.
+
+00:00:50.066 --> 00:00:54.086
+Both values are negative, so the total is more negative than each one.
+
+00:00:54.506 --> 00:00:55.990
+Field strength is different.
+
+00:00:56.330 --> 00:00:59.213
+It is a vector, so opposite directions subtract.
+
+00:01:00.383 --> 00:01:05.715
+An equipotential is a line or surface on which the potential is the same everywhere.
+
+00:01:06.135 --> 00:01:09.735
+When a mass moves along an equipotential, delta V is zero.
+
+00:01:10.075 --> 00:01:11.399
+So no work is needed.
+
+00:01:11.819 --> 00:01:15.220
+Equipotentials cross the field lines at ninety degrees.
+
+00:01:15.640 --> 00:01:17.779
+These circles have equal steps in V.
+
+00:01:18.119 --> 00:01:21.451
+They get further apart outwards, because the field gets weaker.
+
+00:01:22.621 --> 00:01:26.200
+This graph shows the potential against the distance from the centre.
+
+00:01:26.620 --> 00:01:29.330
+The size of g is the gradient of this graph.
+
+00:01:29.750 --> 00:01:31.824
+Draw a tangent at the distance you need.
+
+00:01:32.164 --> 00:01:33.869
+Near the planet the graph is steep:
+
+00:01:34.089 --> 00:01:35.088
+g is large.
+
+00:01:35.428 --> 00:01:37.006
+Further away it is less steep:
+
+00:01:37.226 --> 00:01:38.147
+g is small.
+
+00:01:38.567 --> 00:01:41.901
+Read two points far apart on the tangent, not on the curve.
+
+00:01:42.241 --> 00:01:44.872
+Look carefully at the powers of ten on the axes.
+
+00:01:45.292 --> 00:01:50.207
+The minus sign shows that g points towards lower potential, so towards the planet.
+
+00:01:51.377 --> 00:01:55.482
+Between the Earth and the Moon, the two fields point in opposite directions.
+
+00:01:55.902 --> 00:01:58.166
+Near the Earth, the Earth's field is stronger.
+
+00:01:58.506 --> 00:02:03.018
+But closer to the Moon there is one point where the two fields have the same size.
+
+00:02:03.358 --> 00:02:05.235
+There, the resultant field is zero.
+
+00:02:05.655 --> 00:02:10.304
+x is the distance from the Earth, and d is the distance between the two centres.
+
+00:02:10.644 --> 00:02:11.947
+Set the sizes equal.
+
+00:02:12.367 --> 00:02:15.373
+Rearrange, so that the distances are on one side.
+
+00:02:15.712 --> 00:02:18.985
+Then take the square root of both sides, and solve for x.
+
+00:02:19.905 --> 00:02:23.267
+This is the potential along the line from the Earth to the Moon.
+
+00:02:23.686 --> 00:02:25.685
+At P the tangent is horizontal.
+
+00:02:26.025 --> 00:02:28.335
+The gradient is zero, so g is zero.
+
+00:02:28.755 --> 00:02:31.282
+But the potential itself is not zero there.
+
+00:02:31.622 --> 00:02:34.158
+It is the highest value between the two bodies.
+
+00:02:35.328 --> 00:02:39.760
+Do not subtract potentials because the two bodies are on opposite sides.
+
+00:02:40.180 --> 00:02:41.958
+That rule is for field strengths.
+
+00:02:42.298 --> 00:02:44.863
+Potentials are both negative, and you add them.
+
+00:02:46.033 --> 00:02:47.084
+Exam question.
+
+00:02:47.424 --> 00:02:52.943
+The centres of the Earth and the Moon are 3.84 times ten to the eight metres apart.
+
+00:02:53.283 --> 00:02:57.925
+Find the potential at the midpoint, and the distance from the Earth where g is zero.
+
+00:02:58.345 --> 00:02:59.019
+Part a.
+
+00:02:59.359 --> 00:03:04.019
+The midpoint is 1.92 times ten to the eight metres from each centre.
+
+00:03:04.439 --> 00:03:10.798
+The potential of the Earth is minus 2.074 times ten to the six joules per kilogram.
+
+00:03:11.218 --> 00:03:13.427
+The potential of the Moon is much smaller:
+
+00:03:13.647 --> 00:03:16.606
+minus 2.55 times ten to the four.
+
+00:03:17.026 --> 00:03:17.683
+Add them.
+
+00:03:18.023 --> 00:03:23.301
+The potential is minus 2.10 times ten to the six joules per kilogram.
+
+00:03:24.221 --> 00:03:24.957
+Part b.
+
+00:03:25.297 --> 00:03:27.955
+Set the two field strengths equal and rearrange.
+
+00:03:28.295 --> 00:03:31.034
+The ratio of the masses is 81.2.
+
+00:03:31.454 --> 00:03:32.613
+Take the square root:
+
+00:03:32.833 --> 00:03:34.187
+9.01.
+
+00:03:34.607 --> 00:03:37.305
+Multiply out, and collect x on one side.
+
+00:03:37.645 --> 00:03:40.666
+So x is 0.900 times d.
+
+00:03:41.086 --> 00:03:46.267
+The point is 3.46 times ten to the eight metres from the centre of the Earth.
+
+00:03:47.437 --> 00:03:48.116
+Remember:
+
+00:03:48.336 --> 00:03:51.418
+potential is the potential energy per kilogram.
+
+00:03:51.758 --> 00:03:53.220
+It is a negative scalar.
+
+00:03:53.640 --> 00:03:56.048
+g is the gradient of the V r graph.
+
+00:03:56.468 --> 00:03:59.358
+Fields cancel where the two field strengths are equal.
+
+00:03:59.698 --> 00:04:01.621
+The potential there is not zero.
