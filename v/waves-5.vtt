@@ -1,0 +1,154 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.081
+Standing waves.
+
+00:00:01.421 --> 00:00:07.419
+You will learn how they form, where the nodes and antinodes are, and how to use them to measure a wavelength.
+
+00:00:08.588 --> 00:00:10.323
+This wave travels to the right.
+
+00:00:10.663 --> 00:00:15.447
+And this wave travels to the left, with the same frequency and the same amplitude.
+
+00:00:15.867 --> 00:00:16.903
+They superpose.
+
+00:00:17.243 --> 00:00:18.677
+The sum does not move along:
+
+00:00:18.898 --> 00:00:20.262
+it is a standing wave.
+
+00:00:20.683 --> 00:00:22.852
+At some points the waves always cancel.
+
+00:00:23.192 --> 00:00:24.429
+These points are nodes.
+
+00:00:24.769 --> 00:00:27.002
+A node always has zero displacement.
+
+00:00:27.422 --> 00:00:30.357
+In the middle between two nodes, the waves always add.
+
+00:00:30.697 --> 00:00:34.203
+These points are antinodes, where the amplitude is largest.
+
+00:00:35.373 --> 00:00:36.620
+Look at the distances.
+
+00:00:36.960 --> 00:00:40.166
+The dashed lines are the two extreme positions of the string.
+
+00:00:40.586 --> 00:00:42.787
+From node to node is half a wavelength.
+
+00:00:43.207 --> 00:00:46.731
+From a node to the next antinode is a quarter of a wavelength.
+
+00:00:47.901 --> 00:00:51.441
+A wave travels along the string to the fixed end, and reflects.
+
+00:00:51.781 --> 00:00:54.948
+The incoming wave and the reflected wave superpose.
+
+00:00:55.368 --> 00:00:58.263
+Only certain frequencies fit the length of the string.
+
+00:00:58.603 --> 00:01:01.367
+At these frequencies the amplitude is large.
+
+00:01:01.707 --> 00:01:03.072
+This is called resonance.
+
+00:01:04.242 --> 00:01:06.349
+A travelling wave carries energy along.
+
+00:01:06.689 --> 00:01:08.244
+A standing wave does not.
+
+00:01:08.664 --> 00:01:12.086
+In a travelling wave, every point has the same amplitude.
+
+00:01:12.426 --> 00:01:17.847
+In a standing wave, the amplitude is zero at the nodes, and largest at the antinodes.
+
+00:01:18.267 --> 00:01:22.404
+In a standing wave, all points between two neighbouring nodes are in phase.
+
+00:01:22.824 --> 00:01:25.138
+Points in neighbouring loops are in antiphase:
+
+00:01:25.358 --> 00:01:27.842
+one loop goes up while the next one goes down.
+
+00:01:29.012 --> 00:01:33.017
+Do not take the distance between two neighbouring nodes as the wavelength.
+
+00:01:33.357 --> 00:01:34.676
+It is half a wavelength.
+
+00:01:35.846 --> 00:01:36.897
+Exam question.
+
+00:01:37.237 --> 00:01:40.551
+A loudspeaker of two thousand hertz faces a metal sheet.
+
+00:01:40.891 --> 00:01:44.030
+A microphone between them finds five minima in a row.
+
+00:01:44.370 --> 00:01:47.579
+The first and the fifth are thirty-four centimetres apart.
+
+00:01:47.919 --> 00:01:49.000
+Why are there minima?
+
+00:01:49.340 --> 00:01:50.798
+And what is the speed of sound?
+
+00:01:51.218 --> 00:01:51.892
+Part a.
+
+00:01:52.232 --> 00:01:53.795
+The sound reflects from the sheet.
+
+00:01:54.135 --> 00:01:58.336
+The two waves have the same frequency and travel in opposite directions.
+
+00:01:58.676 --> 00:02:00.307
+So they form a standing wave.
+
+00:02:00.647 --> 00:02:03.640
+The minima are the nodes, where the waves always cancel.
+
+00:02:04.560 --> 00:02:05.296
+Part b.
+
+00:02:05.636 --> 00:02:08.165
+Five minima have four spaces between them.
+
+00:02:08.505 --> 00:02:10.247
+Each space is half a wavelength.
+
+00:02:10.667 --> 00:02:13.629
+So the wavelength is 0.17 metres.
+
+00:02:14.048 --> 00:02:15.798
+Multiply by the frequency.
+
+00:02:16.138 --> 00:02:19.483
+The speed of sound is 340 metres per second.
+
+00:02:20.653 --> 00:02:21.332
+Remember:
+
+00:02:21.552 --> 00:02:25.323
+two equal waves in opposite directions make a standing wave.
+
+00:02:25.743 --> 00:02:27.944
+From node to node is half a wavelength.
+
+00:02:28.364 --> 00:02:30.235
+Count the spaces, not the nodes.

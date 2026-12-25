@@ -1,0 +1,325 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.284
+Two laws of induction.
+
+00:00:01.624 --> 00:00:03.807
+Faraday gives the size of the voltage.
+
+00:00:04.147 --> 00:00:06.355
+Lenz gives the direction of the current.
+
+00:00:07.525 --> 00:00:09.374
+A magnet is at rest near a coil.
+
+00:00:09.714 --> 00:00:12.850
+There is flux through the coil, but the voltmeter shows zero.
+
+00:00:13.270 --> 00:00:15.002
+Move the magnet towards the coil.
+
+00:00:15.342 --> 00:00:18.445
+The flux linkage increases, and a voltage appears.
+
+00:00:18.865 --> 00:00:19.755
+Move it away.
+
+00:00:20.095 --> 00:00:24.053
+The flux linkage decreases, and the voltage has the opposite sign.
+
+00:00:24.473 --> 00:00:26.525
+This is electromagnetic induction:
+
+00:00:26.745 --> 00:00:31.430
+an emf appears in a conductor when the magnetic flux linkage through it changes.
+
+00:00:31.850 --> 00:00:35.784
+The emf is the energy given to each coulomb of charge by a source.
+
+00:00:36.124 --> 00:00:37.459
+Its unit is the volt.
+
+00:00:38.629 --> 00:00:40.039
+There are four common ways.
+
+00:00:40.379 --> 00:00:42.634
+Move a magnet towards or away from the coil.
+
+00:00:42.974 --> 00:00:44.982
+Move the coil into or out of a field.
+
+00:00:45.402 --> 00:00:46.416
+Rotate the coil.
+
+00:00:46.756 --> 00:00:48.864
+Or change the current in a nearby coil.
+
+00:00:49.284 --> 00:00:52.310
+If the circuit is closed, the emf makes a current flow.
+
+00:00:52.650 --> 00:00:55.299
+If it is open, there is an emf but no current.
+
+00:00:56.469 --> 00:00:57.465
+Faraday's law:
+
+00:00:57.685 --> 00:01:02.175
+the size of the induced emf equals the rate of change of the flux linkage.
+
+00:01:02.595 --> 00:01:05.903
+U is minus N times delta phi over delta t.
+
+00:01:06.323 --> 00:01:07.886
+N is the number of turns.
+
+00:01:08.226 --> 00:01:11.795
+Delta phi is the change of flux through one turn, in webers.
+
+00:01:12.135 --> 00:01:15.097
+Delta t is the time for the change, in seconds.
+
+00:01:15.517 --> 00:01:18.235
+If only B changes, take N and A outside.
+
+00:01:18.575 --> 00:01:21.662
+If only the area changes, take N and B outside.
+
+00:01:22.832 --> 00:01:24.687
+Lenz's law gives the direction:
+
+00:01:24.907 --> 00:01:28.451
+the induced current opposes the change in flux that causes it.
+
+00:01:28.871 --> 00:01:30.214
+The N pole approaches.
+
+00:01:30.554 --> 00:01:33.772
+The flux increases, so the coil must repel the magnet.
+
+00:01:34.112 --> 00:01:35.863
+An N pole forms at the near end.
+
+00:01:36.283 --> 00:01:37.681
+The N pole moves away.
+
+00:01:38.021 --> 00:01:41.315
+The flux decreases, so the coil must attract the magnet.
+
+00:01:41.655 --> 00:01:43.382
+An S pole forms at the near end.
+
+00:01:44.552 --> 00:01:47.773
+Lenz's law follows from the conservation of energy.
+
+00:01:48.193 --> 00:01:50.384
+You must do work against the opposing force.
+
+00:01:50.724 --> 00:01:52.803
+This work becomes electrical energy.
+
+00:01:53.223 --> 00:01:58.360
+If the current helped the motion, the magnet would accelerate and give energy without any work.
+
+00:01:58.700 --> 00:01:59.886
+That is impossible.
+
+00:02:01.056 --> 00:02:01.659
+First:
+
+00:02:01.879 --> 00:02:03.851
+does the flux increase or decrease?
+
+00:02:04.191 --> 00:02:04.829
+Second:
+
+00:02:05.049 --> 00:02:06.878
+which pole must form at the near end?
+
+00:02:07.218 --> 00:02:07.810
+Third:
+
+00:02:08.030 --> 00:02:09.662
+use the right-hand grip rule.
+
+00:02:10.082 --> 00:02:11.514
+Look at a face of the coil.
+
+00:02:11.854 --> 00:02:14.250
+An anticlockwise current makes an N pole.
+
+00:02:14.590 --> 00:02:16.516
+A clockwise current makes an S pole.
+
+00:02:16.936 --> 00:02:20.319
+In your answer, always say from where you are looking, for example:
+
+00:02:20.539 --> 00:02:21.539
+seen from above.
+
+00:02:22.709 --> 00:02:25.992
+In every explain question, use four steps in this order.
+
+00:02:26.332 --> 00:02:26.971
+Change:
+
+00:02:27.191 --> 00:02:29.933
+the flux linkage changes, because of the motion.
+
+00:02:30.273 --> 00:02:30.956
+Faraday:
+
+00:02:31.176 --> 00:02:32.576
+so an emf is induced.
+
+00:02:32.995 --> 00:02:33.969
+Closed circuit:
+
+00:02:34.189 --> 00:02:35.353
+so a current flows.
+
+00:02:35.694 --> 00:02:36.309
+Lenz:
+
+00:02:36.529 --> 00:02:39.370
+the magnetic field of this current opposes the change.
+
+00:02:40.540 --> 00:02:47.139
+Eddy currents are currents that flow in closed loops inside a solid piece of metal, when the flux through it changes.
+
+00:02:47.559 --> 00:02:51.026
+Drop a magnet into a copper pipe and into a plastic pipe.
+
+00:02:58.659 --> 00:03:02.737
+In the copper pipe, eddy currents make a force that opposes the motion.
+
+00:03:03.077 --> 00:03:04.629
+So the magnet falls slowly.
+
+00:03:05.049 --> 00:03:06.551
+Plastic does not conduct.
+
+00:03:06.891 --> 00:03:09.043
+There is no current, and no such force.
+
+00:03:10.213 --> 00:03:12.692
+Two discs turn between the poles of magnets.
+
+00:03:13.032 --> 00:03:15.672
+One disc is solid, and the other has slots.
+
+00:03:16.092 --> 00:03:19.814
+In the solid disc, eddy currents make a force against the motion.
+
+00:03:20.154 --> 00:03:21.285
+It stops quickly.
+
+00:03:22.205 --> 00:03:23.868
+This is an eddy-current brake.
+
+00:03:24.208 --> 00:03:26.495
+The kinetic energy of the disc becomes heat.
+
+00:03:26.915 --> 00:03:29.116
+Slots in the metal cut the current loops.
+
+00:03:29.456 --> 00:03:32.347
+So the eddy currents, and the braking force, are smaller.
+
+00:03:33.517 --> 00:03:35.988
+A large flux alone does not give an emf.
+
+00:03:36.328 --> 00:03:37.595
+The flux must change.
+
+00:03:38.765 --> 00:03:39.816
+Exam question.
+
+00:03:40.156 --> 00:03:44.890
+A coil has a flux linkage of 2.3 times ten to the minus two webers.
+
+00:03:45.230 --> 00:03:48.305
+The field falls to zero in 1.5 seconds.
+
+00:03:48.645 --> 00:03:49.978
+Find the average emf.
+
+00:03:50.398 --> 00:03:53.620
+The change in flux linkage is final minus initial.
+
+00:03:54.040 --> 00:03:56.428
+Divide by the time, with the minus sign.
+
+00:03:56.768 --> 00:03:58.488
+The emf is fifteen millivolts.
+
+00:03:59.658 --> 00:04:00.735
+A second question.
+
+00:04:01.075 --> 00:04:05.223
+A magnet falls, N pole first, towards a horizontal metal ring.
+
+00:04:05.563 --> 00:04:06.234
+Part a:
+
+00:04:06.454 --> 00:04:09.034
+find the direction of the current as it approaches.
+
+00:04:10.454 --> 00:04:12.181
+The flux through the ring increases.
+
+00:04:12.521 --> 00:04:14.739
+By Faraday's law an emf is induced.
+
+00:04:15.079 --> 00:04:17.261
+The ring is closed, so a current flows.
+
+00:04:17.681 --> 00:04:21.973
+By Lenz's law, the upper face becomes an N pole, to repel the magnet.
+
+00:04:22.393 --> 00:04:25.803
+The grip rule gives an anticlockwise current, seen from above.
+
+00:04:26.723 --> 00:04:27.459
+Part b.
+
+00:04:27.799 --> 00:04:30.849
+Why does the magnet fall more slowly than without the ring?
+
+00:04:32.469 --> 00:04:36.724
+The ring repels the magnet as it approaches, and attracts it as it leaves.
+
+00:04:37.064 --> 00:04:38.576
+Both forces are upwards.
+
+00:04:38.996 --> 00:04:42.092
+So the resultant force and the acceleration are smaller.
+
+00:04:42.512 --> 00:04:43.259
+Part c.
+
+00:04:43.599 --> 00:04:44.705
+The ring has a cut.
+
+00:04:45.045 --> 00:04:48.671
+There is still an emf, but the circuit is open, so no current flows.
+
+00:04:49.011 --> 00:04:52.166
+There is no opposing force, and the magnet falls freely.
+
+00:04:53.336 --> 00:04:54.705
+Remember Faraday's law:
+
+00:04:54.925 --> 00:04:57.577
+the emf is the rate of change of flux linkage.
+
+00:04:57.997 --> 00:04:58.899
+Lenz's law:
+
+00:04:59.119 --> 00:05:01.228
+the induced current opposes the change.
+
+00:05:01.648 --> 00:05:03.003
+In explain questions:
+
+00:05:03.223 --> 00:05:05.574
+change, Faraday, closed circuit, Lenz.

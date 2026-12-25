@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.258
+Numbers and units.
+
+00:00:01.598 --> 00:00:06.733
+You will learn the prefixes, how to convert areas and times, and how to round your answer.
+
+00:00:07.903 --> 00:00:10.274
+A prefix is a letter in front of a unit.
+
+00:00:10.615 --> 00:00:12.957
+It multiplies the unit by a power of ten.
+
+00:00:13.377 --> 00:00:14.271
+Small units:
+
+00:00:14.491 --> 00:00:16.310
+nano is ten to the minus nine.
+
+00:00:16.650 --> 00:00:18.589
+Micro is ten to the minus six.
+
+00:00:18.929 --> 00:00:20.683
+Milli is ten to the minus three.
+
+00:00:21.023 --> 00:00:23.007
+And centi is ten to the minus two.
+
+00:00:23.427 --> 00:00:24.404
+Large units:
+
+00:00:24.624 --> 00:00:26.056
+kilo is ten to the three.
+
+00:00:26.396 --> 00:00:27.904
+Mega is ten to the six.
+
+00:00:28.244 --> 00:00:29.675
+Giga is ten to the nine.
+
+00:00:30.095 --> 00:00:32.939
+To convert, replace the letter with its power of ten.
+
+00:00:33.279 --> 00:00:39.007
+5.0 millitesla is 5.0 times ten to the minus three tesla.
+
+00:00:39.427 --> 00:00:44.552
+2.45 gigahertz is 2.45 times ten to the nine hertz.
+
+00:00:45.722 --> 00:00:49.292
+Formulas only give the correct unit if you use SI units.
+
+00:00:49.632 --> 00:00:52.924
+Metres, kilograms, seconds, amperes and coulombs.
+
+00:00:53.264 --> 00:00:55.119
+So convert before you calculate.
+
+00:00:55.539 --> 00:00:58.268
+One hour is 3600 seconds.
+
+00:00:58.608 --> 00:01:01.065
+One day is 86 400 seconds.
+
+00:01:01.405 --> 00:01:04.341
+And one gram is ten to the minus three kilograms.
+
+00:01:05.511 --> 00:01:08.533
+Look at a square of one centimetre by one centimetre.
+
+00:01:08.873 --> 00:01:10.966
+One centimetre is ten millimetres.
+
+00:01:11.306 --> 00:01:13.411
+So the square contains ten times ten:
+
+00:01:13.631 --> 00:01:15.303
+one hundred square millimetres.
+
+00:01:15.723 --> 00:01:18.595
+An area has two lengths, so convert both lengths.
+
+00:01:18.935 --> 00:01:22.637
+One square centimetre is ten to the minus four square metres.
+
+00:01:23.807 --> 00:01:26.499
+Do not divide square centimetres by one hundred.
+
+00:01:26.839 --> 00:01:28.351
+Divide by ten thousand.
+
+00:01:28.771 --> 00:01:33.738
+On your calculator, type a power of ten with the times ten to the x key, or EXP.
+
+00:01:34.078 --> 00:01:37.539
+Then the power stays with its number, also in a denominator.
+
+00:01:38.709 --> 00:01:42.885
+Give your answer with the same number of significant figures as the data.
+
+00:01:43.225 --> 00:01:44.772
+That is usually two or three.
+
+00:01:45.192 --> 00:01:47.002
+Zeros at the start do not count.
+
+00:01:47.343 --> 00:01:51.492
+0.0350 has three significant figures.
+
+00:01:51.912 --> 00:01:55.594
+Keep more figures while you calculate, and round only at the end.
+
+00:01:56.764 --> 00:01:57.878
+Practice question.
+
+00:01:58.218 --> 00:02:03.166
+A coil measures 7.0 centimetres by 5.0 centimetres.
+
+00:02:03.506 --> 00:02:07.461
+It is at ninety degrees to a field of 5.0 millitesla.
+
+00:02:07.801 --> 00:02:09.019
+Calculate the flux:
+
+00:02:09.239 --> 00:02:10.529
+phi equals B A.
+
+00:02:10.949 --> 00:02:11.950
+First convert.
+
+00:02:12.290 --> 00:02:17.904
+The sides are 0.070 and 0.050 metres.
+
+00:02:18.244 --> 00:02:22.853
+So the area is 3.5 times ten to the minus three square metres.
+
+00:02:23.273 --> 00:02:27.379
+The field is 5.0 times ten to the minus three tesla.
+
+00:02:27.798 --> 00:02:28.700
+Multiply.
+
+00:02:29.040 --> 00:02:33.447
+The flux is 1.75 times ten to the minus five webers.
+
+00:02:33.787 --> 00:02:35.484
+With two significant figures:
+
+00:02:35.704 --> 00:02:38.261
+1.8 times ten to the minus five.
+
+00:02:39.431 --> 00:02:40.110
+Remember:
+
+00:02:40.330 --> 00:02:41.981
+convert before you calculate.
+
+00:02:42.401 --> 00:02:46.103
+One square centimetre is ten to the minus four square metres.
+
+00:02:46.523 --> 00:02:47.944
+Round only at the end.

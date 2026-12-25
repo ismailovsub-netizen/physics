@@ -1,0 +1,232 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.747
+Three machines with electric and magnetic fields:
+
+00:00:02.967 --> 00:00:06.594
+the velocity selector, the mass spectrometer, and the cyclotron.
+
+00:00:07.764 --> 00:00:13.997
+A velocity selector uses an electric field and a magnetic field at ninety degrees to each other.
+
+00:00:14.337 --> 00:00:16.280
+Only one speed can pass straight through.
+
+00:00:16.701 --> 00:00:18.941
+An electron enters between the plates.
+
+00:00:19.281 --> 00:00:22.308
+The electric force pulls it up, to the positive plate.
+
+00:00:22.648 --> 00:00:24.438
+The magnetic force pushes it down.
+
+00:00:24.858 --> 00:00:28.516
+If the two forces are equal, the electron is not deflected.
+
+00:00:28.936 --> 00:00:30.564
+B q v equals q E.
+
+00:00:30.904 --> 00:00:33.596
+The charge cancels, so v is E over B.
+
+00:00:34.766 --> 00:00:39.756
+If the electron is too slow, the magnetic force is smaller than the electric force.
+
+00:00:40.096 --> 00:00:42.091
+It bends towards the positive plate.
+
+00:00:42.511 --> 00:00:46.931
+If it is too fast, the magnetic force is larger, and it bends the other way.
+
+00:00:47.351 --> 00:00:51.118
+The result E over B does not contain the charge or the mass.
+
+00:00:51.458 --> 00:00:55.086
+So the selector works in the same way for every charged particle.
+
+00:00:56.256 --> 00:01:00.098
+An exam question can ask for the direction of the magnetic field.
+
+00:01:00.438 --> 00:01:01.521
+Use three steps.
+
+00:01:01.941 --> 00:01:04.608
+First, find the electric force on the particle.
+
+00:01:04.948 --> 00:01:07.529
+An electron is pulled to the positive plate.
+
+00:01:07.949 --> 00:01:10.988
+Second, the magnetic force must point the opposite way.
+
+00:01:11.408 --> 00:01:13.816
+Third, use the left-hand rule to find B.
+
+00:01:14.156 --> 00:01:18.084
+For an electron, the second finger points opposite to its velocity.
+
+00:01:19.254 --> 00:01:22.167
+A mass spectrometer separates ions by their mass.
+
+00:01:22.507 --> 00:01:25.582
+Ions are atoms that have lost or gained electrons.
+
+00:01:26.002 --> 00:01:28.377
+An electric field accelerates the ions.
+
+00:01:28.717 --> 00:01:31.640
+A velocity selector lets only one speed through.
+
+00:01:31.980 --> 00:01:34.920
+Then a magnetic field bends them into a semicircle.
+
+00:01:36.560 --> 00:01:39.044
+The speed, the field and the charge are the same.
+
+00:01:39.384 --> 00:01:41.811
+So the radius is proportional to the mass.
+
+00:01:42.151 --> 00:01:44.683
+The heavier ion has the larger radius.
+
+00:01:46.731 --> 00:01:50.430
+Each ion lands at a distance of two r from the point where it entered.
+
+00:01:51.600 --> 00:01:57.280
+A cyclotron accelerates particles with an electric field, and bends them with a magnetic field.
+
+00:01:57.700 --> 00:02:00.114
+It has two hollow electrodes, called dees.
+
+00:02:00.454 --> 00:02:04.347
+The magnetic field in the dees bends the particle into a semicircle.
+
+00:02:04.767 --> 00:02:08.252
+In the gap between the dees, an electric field accelerates it.
+
+00:02:08.592 --> 00:02:10.660
+Each crossing adds the energy q U.
+
+00:02:11.080 --> 00:02:13.339
+The voltage reverses every half turn.
+
+00:02:13.679 --> 00:02:15.988
+So the force in the gap is always forwards.
+
+00:02:16.408 --> 00:02:21.839
+After each crossing the particle is faster, so the radius of the next semicircle is larger.
+
+00:02:23.009 --> 00:02:25.375
+Each half turn takes pi m over B q.
+
+00:02:25.715 --> 00:02:27.477
+This does not depend on the speed.
+
+00:02:27.897 --> 00:02:30.316
+So the voltage can have one fixed frequency:
+
+00:02:30.536 --> 00:02:32.011
+B q over two pi m.
+
+00:02:32.431 --> 00:02:36.830
+After capital N crossings from rest, the kinetic energy is N q U.
+
+00:02:38.000 --> 00:02:42.628
+A linear accelerator has tubes in a straight line, with an alternating voltage.
+
+00:02:42.968 --> 00:02:46.399
+The particles are accelerated in each gap between two tubes.
+
+00:02:46.739 --> 00:02:49.791
+After n gaps they have gained the energy n q U.
+
+00:02:50.211 --> 00:02:56.454
+In a circular accelerator, such as the LHC, the particles go round a ring of constant radius.
+
+00:02:56.794 --> 00:02:59.356
+Electric fields accelerate them in each lap.
+
+00:02:59.696 --> 00:03:04.412
+The magnetic field must increase as they get faster, to keep the radius constant.
+
+00:03:05.582 --> 00:03:08.955
+In a cyclotron, do not count turns instead of crossings.
+
+00:03:09.295 --> 00:03:11.755
+One full turn has two crossings of the gap.
+
+00:03:12.925 --> 00:03:13.976
+Exam question.
+
+00:03:14.316 --> 00:03:18.474
+Protons start at rest and cross the gap of a cyclotron twelve times.
+
+00:03:18.814 --> 00:03:24.346
+The potential difference is five kilovolts and the field is 0.50 tesla.
+
+00:03:24.686 --> 00:03:27.768
+Find the final speed, and the total time in the dees.
+
+00:03:28.188 --> 00:03:28.862
+Part a.
+
+00:03:29.202 --> 00:03:31.926
+Twelve crossings give the energy twelve e U.
+
+00:03:32.346 --> 00:03:33.301
+Solve for v.
+
+00:03:33.641 --> 00:03:37.933
+The speed is 3.39 times ten to the six metres per second.
+
+00:03:38.853 --> 00:03:39.589
+Part b.
+
+00:03:39.929 --> 00:03:44.308
+Half a turn takes 6.56 times ten to the minus eight seconds.
+
+00:03:44.728 --> 00:03:48.350
+There is one half turn after each crossing, so twelve half turns.
+
+00:03:48.690 --> 00:03:53.115
+The total time is 7.9 times ten to the minus seven seconds.
+
+00:03:54.285 --> 00:03:55.362
+A second question.
+
+00:03:55.702 --> 00:04:01.053
+Plates 1.5 centimetres apart have a potential difference of nine hundred volts.
+
+00:04:01.393 --> 00:04:04.499
+The magnetic field is 0.30 tesla.
+
+00:04:04.839 --> 00:04:06.496
+Which speed is not deflected?
+
+00:04:06.916 --> 00:04:08.360
+First the electric field:
+
+00:04:08.580 --> 00:04:09.470
+U over d.
+
+00:04:09.890 --> 00:04:12.527
+The forces balance, so v is E over B.
+
+00:04:12.867 --> 00:04:17.033
+The speed is 2.0 times ten to the five metres per second.
+
+00:04:18.203 --> 00:04:18.882
+Remember:
+
+00:04:19.102 --> 00:04:22.012
+in a velocity selector the two forces are equal.
+
+00:04:22.432 --> 00:04:26.202
+In a mass spectrometer, a heavier ion has a larger radius.
+
+00:04:26.622 --> 00:04:31.399
+In a cyclotron, the electric field accelerates and the magnetic field bends.
+
+00:04:31.739 --> 00:04:32.845
+Count the crossings.

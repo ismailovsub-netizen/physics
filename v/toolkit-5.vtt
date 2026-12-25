@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.199
+The inverse-square law.
+
+00:00:01.539 --> 00:00:06.557
+You will learn how a force changes when the distance changes, without a long calculation.
+
+00:00:07.727 --> 00:00:12.905
+A quantity follows an inverse-square law when it is proportional to one over r squared.
+
+00:00:13.325 --> 00:00:14.329
+This sign means:
+
+00:00:14.549 --> 00:00:15.808
+is proportional to.
+
+00:00:16.148 --> 00:00:18.747
+If one side doubles, the other side doubles.
+
+00:00:19.167 --> 00:00:23.151
+The gravitational force and the electric force both follow this law.
+
+00:00:23.491 --> 00:00:27.088
+So do the field strengths around a planet and around a point charge.
+
+00:00:28.258 --> 00:00:29.983
+Look at the lines from a point source.
+
+00:00:30.323 --> 00:00:32.726
+At a distance r they go through one area.
+
+00:00:33.146 --> 00:00:39.089
+At twice the distance, the same lines go through an area that is two times wider and two times higher.
+
+00:00:39.429 --> 00:00:40.899
+That is four times larger.
+
+00:00:41.319 --> 00:00:44.881
+At three times the distance, the area is nine times larger.
+
+00:00:45.220 --> 00:00:47.195
+So the field is nine times weaker.
+
+00:00:48.365 --> 00:00:51.310
+First, find the factor by which the distance changes.
+
+00:00:51.650 --> 00:00:53.178
+Second, square this factor.
+
+00:00:53.598 --> 00:00:54.190
+Third:
+
+00:00:54.410 --> 00:00:57.487
+if the distance grows, divide the force by this number.
+
+00:00:57.827 --> 00:00:59.805
+If the distance shrinks, multiply.
+
+00:01:00.975 --> 00:01:04.050
+Force and field strength use the square of the distance.
+
+00:01:04.390 --> 00:01:06.433
+At ten r, the force is one hundredth.
+
+00:01:06.853 --> 00:01:08.197
+Potential is different.
+
+00:01:08.537 --> 00:01:11.492
+It is proportional to one over r, without the square.
+
+00:01:11.832 --> 00:01:13.459
+At ten r, it is one tenth.
+
+00:01:13.879 --> 00:01:15.762
+On a graph, both curves decrease.
+
+00:01:16.102 --> 00:01:18.584
+But the force decreases faster than the potential.
+
+00:01:19.754 --> 00:01:22.837
+Do not use the height above the surface as the distance.
+
+00:01:23.176 --> 00:01:25.548
+The distance r is measured from the centre.
+
+00:01:26.718 --> 00:01:27.832
+Practice question.
+
+00:01:28.172 --> 00:01:33.294
+An astronaut weighs eight hundred newtons on the surface of a planet of radius R.
+
+00:01:33.634 --> 00:01:37.850
+Find the weight at a height of R, and at a height of three R above the surface.
+
+00:01:38.270 --> 00:01:38.944
+Part a.
+
+00:01:39.284 --> 00:01:42.361
+At a height of R, the distance from the centre is two R.
+
+00:01:42.701 --> 00:01:45.120
+The factor is two, so divide by four.
+
+00:01:45.460 --> 00:01:47.238
+The weight is two hundred newtons.
+
+00:01:47.658 --> 00:01:48.394
+Part b.
+
+00:01:48.734 --> 00:01:51.368
+At a height of three R, the distance is four R.
+
+00:01:51.708 --> 00:01:52.944
+Divide by sixteen.
+
+00:01:53.284 --> 00:01:54.768
+The weight is fifty newtons.
+
+00:01:55.938 --> 00:01:56.617
+Remember:
+
+00:01:56.837 --> 00:01:59.912
+force and field strength use the square of the distance.
+
+00:02:00.332 --> 00:02:01.499
+Potential does not.
+
+00:02:01.919 --> 00:02:03.427
+Measure r from the centre.

@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.064
+Magnetic flux.
+
+00:00:01.404 --> 00:00:06.091
+You will learn what it measures, how the angle changes it, and what flux linkage is.
+
+00:00:07.261 --> 00:00:09.299
+A magnetic field passes through a coil.
+
+00:00:09.639 --> 00:00:14.482
+The magnetic flux measures the total field that passes through the area of the coil.
+
+00:00:14.902 --> 00:00:18.336
+A stronger field, or a larger area, gives more flux.
+
+00:00:19.002 --> 00:00:20.369
+The unit is the weber.
+
+00:00:20.709 --> 00:00:22.854
+One weber is one tesla metre squared.
+
+00:00:24.024 --> 00:00:27.073
+The flux is B times A times cosine theta.
+
+00:00:27.493 --> 00:00:29.475
+B is the flux density in tesla.
+
+00:00:29.815 --> 00:00:32.206
+A is the area of the coil in square metres.
+
+00:00:32.626 --> 00:00:36.357
+The normal is the line at ninety degrees to the surface of the coil.
+
+00:00:36.697 --> 00:00:39.576
+Theta is the angle between the field and the normal.
+
+00:00:40.746 --> 00:00:42.246
+The coil faces the field.
+
+00:00:42.586 --> 00:00:45.872
+Its normal is parallel to the field, so theta is zero.
+
+00:00:46.212 --> 00:00:48.596
+The flux has its maximum value, B A.
+
+00:00:49.016 --> 00:00:53.642
+When the coil turns, fewer field lines pass through it, and the flux decreases.
+
+00:00:54.062 --> 00:00:57.353
+When the coil lies along the field, no lines pass through it.
+
+00:00:57.693 --> 00:00:58.898
+The flux is zero.
+
+00:01:00.068 --> 00:01:01.871
+A coil has capital N turns.
+
+00:01:02.211 --> 00:01:04.170
+Each turn has the flux phi through it.
+
+00:01:04.590 --> 00:01:09.425
+The flux linkage is the flux through one turn, multiplied by the number of turns.
+
+00:01:09.845 --> 00:01:11.854
+So it is N B A cosine theta.
+
+00:01:12.194 --> 00:01:13.889
+The unit is also the weber.
+
+00:01:15.059 --> 00:01:19.889
+An exam question often gives the angle between the field and the plane of the coil.
+
+00:01:20.229 --> 00:01:21.619
+Here it is thirty degrees.
+
+00:01:21.959 --> 00:01:23.984
+Do not use this angle in the formula.
+
+00:01:24.404 --> 00:01:26.545
+Subtract it from ninety degrees first.
+
+00:01:26.885 --> 00:01:28.417
+Theta is sixty degrees.
+
+00:01:28.837 --> 00:01:31.138
+And change square centimetres to square metres:
+
+00:01:31.358 --> 00:01:35.060
+one square centimetre is ten to the minus four square metres.
+
+00:01:36.230 --> 00:01:37.281
+Exam question.
+
+00:01:37.621 --> 00:01:41.851
+The poles of an electromagnet are twelve centimetres by eight centimetres.
+
+00:01:42.191 --> 00:01:45.915
+The field between them is 0.040 tesla.
+
+00:01:46.255 --> 00:01:49.235
+A coil of sixty turns encloses all of the flux.
+
+00:01:49.575 --> 00:01:50.892
+Find the flux linkage.
+
+00:01:51.312 --> 00:01:53.334
+First the area, in square metres.
+
+00:01:53.754 --> 00:01:57.910
+The field is at ninety degrees to the poles, so cosine theta is one.
+
+00:01:58.250 --> 00:01:59.709
+The flux is B times A.
+
+00:02:00.129 --> 00:02:01.867
+Multiply by sixty turns.
+
+00:02:02.207 --> 00:02:06.404
+The flux linkage is 2.3 times ten to the minus two webers.
+
+00:02:07.574 --> 00:02:08.253
+Remember:
+
+00:02:08.473 --> 00:02:10.459
+the flux is B A cosine theta.
+
+00:02:10.879 --> 00:02:13.687
+Theta is measured from the normal, not from the coil.
+
+00:02:14.107 --> 00:02:17.205
+For N turns, the flux linkage is N times phi.

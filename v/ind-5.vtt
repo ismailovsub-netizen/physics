@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.931
+A full exam question on induction.
+
+00:00:02.272 --> 00:00:03.431
+It has six parts.
+
+00:00:03.771 --> 00:00:07.967
+Pause after each part, solve it on paper, and then compare each step.
+
+00:00:09.137 --> 00:00:11.170
+A flat coil has four hundred turns.
+
+00:00:11.510 --> 00:00:18.137
+It is 9.0 centimetres long, in the direction of motion, and 6.0 centimetres high.
+
+00:00:18.557 --> 00:00:26.114
+It moves to the right at 3.0 millimetres per second, through a field of 0.20 tesla into the page.
+
+00:00:26.454 --> 00:00:29.324
+The field region is 24 centimetres wide.
+
+00:00:30.494 --> 00:00:31.168
+Part a.
+
+00:00:31.508 --> 00:00:34.466
+How long does the coil take to enter the field completely?
+
+00:00:36.086 --> 00:00:39.761
+The coil must move its own length, 9.0 centimetres.
+
+00:00:40.181 --> 00:00:43.458
+Time is distance over speed, with both in millimetres.
+
+00:00:43.798 --> 00:00:45.293
+The time is thirty seconds.
+
+00:00:46.463 --> 00:00:47.199
+Part b.
+
+00:00:47.539 --> 00:00:51.184
+Calculate the flux through one turn when the coil is fully inside.
+
+00:00:52.804 --> 00:00:54.826
+First the area, in square metres.
+
+00:00:55.246 --> 00:00:58.135
+The coil faces the field, so the flux is B A.
+
+00:00:58.475 --> 00:01:02.395
+It is 1.08 times ten to the minus three webers.
+
+00:01:03.565 --> 00:01:04.312
+Part c.
+
+00:01:04.652 --> 00:01:06.852
+Calculate the emf while the coil enters.
+
+00:01:08.472 --> 00:01:12.753
+The speed is constant, so the area in the field grows at a constant rate.
+
+00:01:13.173 --> 00:01:15.058
+Divide the flux by thirty seconds.
+
+00:01:15.478 --> 00:01:17.723
+Faraday's law, with four hundred turns.
+
+00:01:18.063 --> 00:01:20.812
+The emf is minus 14.4 millivolts.
+
+00:01:21.982 --> 00:01:22.765
+Part d.
+
+00:01:23.105 --> 00:01:25.812
+Describe the emf–time graph for the whole motion.
+
+00:01:27.432 --> 00:01:30.156
+From zero to thirty seconds, the coil enters:
+
+00:01:30.376 --> 00:01:32.342
+minus 14.4 millivolts.
+
+00:01:32.762 --> 00:01:37.716
+Fully inside, it moves another 24 minus 9, so fifteen centimetres.
+
+00:01:38.056 --> 00:01:39.492
+This takes fifty seconds.
+
+00:01:39.832 --> 00:01:42.341
+The flux is constant, so the emf is zero.
+
+00:01:42.761 --> 00:01:45.647
+From eighty to one hundred and ten seconds it leaves:
+
+00:01:45.867 --> 00:01:47.695
+plus 14.4 millivolts.
+
+00:01:48.865 --> 00:01:49.615
+Part e.
+
+00:01:49.955 --> 00:01:52.985
+Which way do the electrons move while the coil enters?
+
+00:01:54.605 --> 00:01:57.271
+Only the right-hand side of the coil cuts the field.
+
+00:01:57.691 --> 00:01:58.653
+Right-hand rule:
+
+00:01:58.873 --> 00:02:01.292
+thumb to the right, first finger into the page.
+
+00:02:01.632 --> 00:02:03.087
+The second finger points up.
+
+00:02:03.507 --> 00:02:08.269
+Up on the right-hand side means that the conventional current is anticlockwise.
+
+00:02:08.609 --> 00:02:10.495
+Electrons move the opposite way:
+
+00:02:10.715 --> 00:02:11.515
+clockwise.
+
+00:02:12.685 --> 00:02:13.390
+Part f.
+
+00:02:13.730 --> 00:02:16.237
+The resistance of the coil is six hundred ohms.
+
+00:02:16.577 --> 00:02:18.805
+Find the force needed for constant speed.
+
+00:02:20.425 --> 00:02:21.466
+First the current:
+
+00:02:21.686 --> 00:02:22.572
+U over R.
+
+00:02:22.992 --> 00:02:28.102
+The side in the field is 6.0 centimetres long, and it has four hundred wires.
+
+00:02:28.441 --> 00:02:30.149
+So the force is N B I L.
+
+00:02:30.488 --> 00:02:33.953
+It is 1.2 times ten to the minus four newtons.
+
+00:02:34.373 --> 00:02:37.733
+By Lenz's law, the magnetic force opposes the motion.
+
+00:02:38.073 --> 00:02:40.075
+So the external force is to the right.
+
+00:02:41.245 --> 00:02:45.005
+In part f, do not use the length 9.0 centimetres.
+
+00:02:45.345 --> 00:02:49.580
+The side that cuts the field is the side of 6.0 centimetres.
+
+00:02:50.750 --> 00:02:51.637
+Question one.
+
+00:02:51.978 --> 00:02:54.041
+A magnet is at rest inside a coil.
+
+00:02:54.381 --> 00:02:55.339
+Is there an emf?
+
+00:02:58.259 --> 00:03:01.133
+The flux linkage is large, but it does not change.
+
+00:03:01.473 --> 00:03:02.618
+So there is no emf.
+
+00:03:03.538 --> 00:03:04.460
+Question two.
+
+00:03:04.800 --> 00:03:06.572
+A coil spins twice as fast.
+
+00:03:06.912 --> 00:03:09.347
+What happens to the maximum emf and the period?
+
+00:03:12.267 --> 00:03:15.143
+The maximum emf is proportional to the frequency.
+
+00:03:15.483 --> 00:03:17.301
+It doubles, and the period halves.
+
+00:03:18.221 --> 00:03:19.186
+Question three.
+
+00:03:19.526 --> 00:03:22.109
+Which rule gives the force on a wire with a current?
+
+00:03:25.029 --> 00:03:28.077
+The current is given, so it is Fleming's left-hand rule.
+
+00:03:28.417 --> 00:03:31.643
+The right-hand rule is for a motion that causes a current.
+
+00:03:32.813 --> 00:03:33.492
+Remember:
+
+00:03:33.712 --> 00:03:36.206
+divide the change of flux linkage by the time.
+
+00:03:36.626 --> 00:03:40.938
+If the coil is fully inside, the flux is constant and the emf is zero.
+
+00:03:41.358 --> 00:03:44.893
+Use the length of the side that cuts the field, and all the turns.

@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.929
+The resonance tube, echoes, and a full exam question on waves.
+
+00:00:05.099 --> 00:00:08.755
+A sound of fixed frequency is played above a tube with water in it.
+
+00:00:09.175 --> 00:00:12.161
+At certain lengths of the air column, the sound is loud.
+
+00:00:12.501 --> 00:00:16.235
+There is a node at the water surface, and an antinode at the open end.
+
+00:00:16.655 --> 00:00:18.202
+Move the water level down.
+
+00:00:18.542 --> 00:00:21.078
+The sound becomes quiet, and then loud again.
+
+00:00:21.498 --> 00:00:25.120
+From one loud length to the next, the difference is half a wavelength.
+
+00:00:25.998 --> 00:00:31.098
+This is true for any two neighbouring loud lengths, even if you do not know which harmonics they are.
+
+00:00:32.268 --> 00:00:34.176
+Sound travels to the wall and back.
+
+00:00:34.516 --> 00:00:36.000
+So the distance is two d.
+
+00:00:36.968 --> 00:00:38.583
+The speed is two d over t.
+
+00:00:39.003 --> 00:00:42.314
+On a graph of t against d, the gradient is two over v.
+
+00:00:42.654 --> 00:00:44.347
+So v is two over the gradient.
+
+00:00:45.517 --> 00:00:47.436
+Do not use d in place of two d.
+
+00:00:47.776 --> 00:00:49.263
+The sound goes there and back.
+
+00:00:50.433 --> 00:00:51.784
+A full exam question.
+
+00:00:52.124 --> 00:01:00.394
+A wire of length 1.50 metres between two fixed points has a fundamental frequency of 120 hertz.
+
+00:01:00.734 --> 00:01:01.405
+Part a:
+
+00:01:01.625 --> 00:01:03.708
+find the wavelength and the wave speed.
+
+00:01:05.328 --> 00:01:07.124
+The fundamental has one loop.
+
+00:01:07.464 --> 00:01:09.160
+So the length is half a wavelength.
+
+00:01:09.500 --> 00:01:12.237
+The wavelength is 3.00 metres.
+
+00:01:12.657 --> 00:01:13.994
+The speed is f lambda.
+
+00:01:14.334 --> 00:01:16.702
+It is 360 metres per second.
+
+00:01:17.872 --> 00:01:18.608
+Part b.
+
+00:01:18.948 --> 00:01:20.710
+Describe the second overtone.
+
+00:01:22.330 --> 00:01:25.535
+An overtone is any harmonic above the fundamental.
+
+00:01:25.875 --> 00:01:28.421
+The first overtone is the second harmonic.
+
+00:01:28.761 --> 00:01:31.542
+So the second overtone is the third harmonic.
+
+00:01:31.962 --> 00:01:34.796
+It has three loops, four nodes, and three antinodes.
+
+00:01:35.136 --> 00:01:39.766
+Its frequency is three times 120, so 360 hertz.
+
+00:01:40.936 --> 00:01:41.683
+Part c.
+
+00:01:42.023 --> 00:01:44.034
+Which points of the wire move fastest?
+
+00:01:45.654 --> 00:01:46.610
+The antinodes.
+
+00:01:46.950 --> 00:01:51.679
+They have the largest amplitude, so they pass their rest position with the highest speed.
+
+00:01:52.849 --> 00:01:53.632
+Part d.
+
+00:01:53.972 --> 00:01:56.451
+The wire is shortened to two thirds of its length.
+
+00:01:56.791 --> 00:01:58.887
+Find the new fundamental frequency.
+
+00:02:00.507 --> 00:02:06.141
+The tension and the wire are the same, so the speed is still 360 metres per second.
+
+00:02:06.561 --> 00:02:09.769
+The new length is one metre, so the wavelength is two metres.
+
+00:02:10.189 --> 00:02:12.063
+Divide the speed by the wavelength.
+
+00:02:12.403 --> 00:02:14.822
+The frequency is 180 hertz.
+
+00:02:15.992 --> 00:02:16.742
+Part e.
+
+00:02:17.082 --> 00:02:24.870
+A sound of 850 hertz above a tube is loud at an air length of thirty centimetres, and next at fifty centimetres.
+
+00:02:25.210 --> 00:02:26.487
+Find the speed of sound.
+
+00:02:28.107 --> 00:02:30.769
+Neighbouring loud lengths differ by half a wavelength:
+
+00:02:30.989 --> 00:02:32.892
+0.20 metres.
+
+00:02:33.232 --> 00:02:36.293
+So the wavelength is 0.40 metres.
+
+00:02:36.713 --> 00:02:38.463
+Multiply by the frequency.
+
+00:02:38.803 --> 00:02:42.148
+The speed of sound is 340 metres per second.
+
+00:02:43.318 --> 00:02:44.023
+Part f.
+
+00:02:44.363 --> 00:02:46.708
+Why is the sound loud only at certain lengths?
+
+00:02:48.327 --> 00:02:52.473
+The sound reflects from the water, and superposes with the incoming sound.
+
+00:02:52.893 --> 00:02:59.015
+Only at certain lengths does a standing wave fit, with a node at the water and an antinode at the open end.
+
+00:02:59.355 --> 00:03:01.984
+Then the air resonates with a large amplitude.
+
+00:03:03.154 --> 00:03:04.041
+Question one.
+
+00:03:04.382 --> 00:03:09.692
+A pipe gives 150, 450 and 750 hertz only.
+
+00:03:10.032 --> 00:03:11.295
+What kind of pipe is it?
+
+00:03:14.215 --> 00:03:16.154
+The ratio is one to three to five:
+
+00:03:16.374 --> 00:03:17.712
+only odd harmonics.
+
+00:03:18.052 --> 00:03:19.439
+So it is closed at one end.
+
+00:03:20.359 --> 00:03:21.281
+Question two.
+
+00:03:21.621 --> 00:03:24.773
+What is the path difference at the second minimum from the centre?
+
+00:03:27.693 --> 00:03:29.787
+The first minimum has half a wavelength.
+
+00:03:30.127 --> 00:03:32.260
+The second has one and a half wavelengths.
+
+00:03:33.180 --> 00:03:34.145
+Question three.
+
+00:03:34.485 --> 00:03:37.199
+An open pipe and a closed pipe have the same length.
+
+00:03:37.539 --> 00:03:40.106
+Which one has the lower fundamental frequency?
+
+00:03:43.026 --> 00:03:46.959
+The open pipe has a wavelength of two L, and the closed pipe four L.
+
+00:03:47.299 --> 00:03:49.455
+So the closed pipe has half the frequency.
+
+00:03:50.625 --> 00:03:51.304
+Remember:
+
+00:03:51.524 --> 00:03:54.198
+neighbouring loud lengths differ by half a wavelength.
+
+00:03:54.618 --> 00:03:56.767
+For an echo, the distance is two d.
+
+00:03:57.187 --> 00:04:01.009
+The n-th overtone is harmonic n plus one, for a string.

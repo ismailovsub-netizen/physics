@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.863
+Interference.
+
+00:00:01.203 --> 00:00:05.917
+You will learn what happens when two waves meet, and how to find the maxima and the minima.
+
+00:00:07.087 --> 00:00:11.790
+Where two waves meet, the total displacement is the sum of the separate displacements.
+
+00:00:12.129 --> 00:00:14.372
+This is the principle of superposition.
+
+00:00:14.792 --> 00:00:16.494
+Here the waves arrive in phase.
+
+00:00:16.834 --> 00:00:19.226
+The amplitudes add and give a maximum.
+
+00:00:19.566 --> 00:00:21.359
+This is constructive interference.
+
+00:00:21.779 --> 00:00:24.240
+Now shift the second wave by half a cycle.
+
+00:00:24.580 --> 00:00:26.308
+The waves arrive in antiphase.
+
+00:00:26.648 --> 00:00:28.392
+They cancel, and give a minimum.
+
+00:00:28.732 --> 00:00:30.571
+This is destructive interference.
+
+00:00:31.741 --> 00:00:33.568
+Two sources oscillate in phase.
+
+00:00:33.908 --> 00:00:36.385
+A wave from each source travels to a point P.
+
+00:00:36.805 --> 00:00:40.637
+The path difference, delta, is the difference between the two distances.
+
+00:00:41.057 --> 00:00:43.074
+In the middle, the distances are equal.
+
+00:00:43.414 --> 00:00:45.743
+Delta is zero, so there is a maximum.
+
+00:00:46.163 --> 00:00:48.651
+Move P until delta is half a wavelength.
+
+00:00:48.991 --> 00:00:50.711
+The waves arrive in antiphase:
+
+00:00:50.931 --> 00:00:51.634
+a minimum.
+
+00:00:52.054 --> 00:00:54.662
+At one whole wavelength they are in phase again:
+
+00:00:54.882 --> 00:00:55.988
+the next maximum.
+
+00:00:57.158 --> 00:00:59.137
+For sources that oscillate in phase:
+
+00:00:59.357 --> 00:01:05.329
+a maximum when delta is n lambda, and a minimum when delta is n plus one half, times lambda.
+
+00:01:05.749 --> 00:01:07.940
+n is zero, one, two, and so on.
+
+00:01:08.279 --> 00:01:10.178
+It is called the order of the maximum.
+
+00:01:10.598 --> 00:01:13.447
+The phase difference is two pi delta over lambda.
+
+00:01:14.617 --> 00:01:19.719
+Two sources are coherent when they have the same frequency and a constant phase difference.
+
+00:01:20.139 --> 00:01:25.888
+If the phase difference changed, the maxima and minima would move, and there would be no steady pattern.
+
+00:01:26.308 --> 00:01:28.142
+The green lines show the maxima.
+
+00:01:28.562 --> 00:01:31.745
+With a larger wavelength, the maxima are further apart.
+
+00:01:32.165 --> 00:01:35.749
+With the sources further apart, the maxima are closer together.
+
+00:01:36.919 --> 00:01:38.724
+For a question with two sources:
+
+00:01:38.944 --> 00:01:43.764
+draw a right-angled triangle for each path, and find each length with Pythagoras.
+
+00:01:44.184 --> 00:01:45.610
+Subtract to get delta.
+
+00:01:45.950 --> 00:01:47.090
+Divide by lambda.
+
+00:01:47.430 --> 00:01:49.233
+A whole number means a maximum.
+
+00:01:49.573 --> 00:01:51.881
+A whole number plus one half means a minimum.
+
+00:01:52.301 --> 00:01:53.881
+Do not round the lengths too early.
+
+00:01:54.221 --> 00:01:57.796
+You subtract two almost equal numbers, so keep four figures.
+
+00:01:58.966 --> 00:02:00.017
+Exam question.
+
+00:02:00.357 --> 00:02:03.433
+Two speakers in phase are 1.2 metres apart.
+
+00:02:03.773 --> 00:02:07.177
+A microphone moves along a line four metres in front of them.
+
+00:02:07.517 --> 00:02:12.088
+The first maximum beside the central one is directly opposite one speaker.
+
+00:02:12.428 --> 00:02:13.632
+Find the frequency.
+
+00:02:14.052 --> 00:02:17.405
+The path from the nearer speaker is 4.0 metres.
+
+00:02:17.745 --> 00:02:19.539
+Pythagoras gives the other path:
+
+00:02:19.759 --> 00:02:21.763
+4.176 metres.
+
+00:02:22.183 --> 00:02:25.441
+The path difference is 0.176 metres.
+
+00:02:25.781 --> 00:02:30.134
+It is the first maximum beside the centre, so delta is one wavelength.
+
+00:02:30.554 --> 00:02:32.586
+The frequency is v over lambda.
+
+00:02:32.926 --> 00:02:36.145
+It is 1.93 times ten to the three hertz.
+
+00:02:37.315 --> 00:02:38.392
+A second question.
+
+00:02:38.732 --> 00:02:43.206
+A speaker H and a microphone M are 1.60 metres apart.
+
+00:02:43.546 --> 00:02:46.288
+A plate parallel to them is slowly moved away.
+
+00:02:46.628 --> 00:02:50.871
+The first maximum is heard when d is 0.45 metres.
+
+00:02:51.211 --> 00:02:51.882
+Part a:
+
+00:02:52.102 --> 00:02:53.600
+why does the loudness change?
+
+00:02:54.020 --> 00:02:57.329
+The direct wave and the reflected wave superpose at M.
+
+00:02:57.749 --> 00:02:59.991
+Moving the plate changes the path difference.
+
+00:03:00.331 --> 00:03:03.166
+So the waves arrive in phase, or in antiphase.
+
+00:03:04.085 --> 00:03:04.821
+Part b.
+
+00:03:05.161 --> 00:03:13.780
+Half of the reflected path is the longest side of a triangle with the sides 0.80 and 0.45 metres.
+
+00:03:14.120 --> 00:03:16.882
+The whole path is 1.836 metres.
+
+00:03:17.302 --> 00:03:18.824
+Subtract the direct path.
+
+00:03:19.164 --> 00:03:21.966
+At the first maximum, delta is one wavelength.
+
+00:03:22.386 --> 00:03:23.133
+Part c.
+
+00:03:23.473 --> 00:03:25.256
+Sound is faster in warmer air.
+
+00:03:25.596 --> 00:03:28.750
+The frequency is constant, so the wavelength increases.
+
+00:03:29.090 --> 00:03:32.189
+The path difference must be larger, so d must increase.
+
+00:03:33.359 --> 00:03:34.038
+Remember:
+
+00:03:34.258 --> 00:03:37.783
+a maximum when the path difference is a whole number of wavelengths.
+
+00:03:38.203 --> 00:03:40.903
+A minimum when it is a whole number plus one half.
+
+00:03:41.323 --> 00:03:42.959
+The sources must be coherent:
+
+00:03:43.179 --> 00:03:45.989
+the same frequency and a constant phase difference.

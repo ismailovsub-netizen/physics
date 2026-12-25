@@ -1,0 +1,157 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.346
+Vectors and forces.
+
+00:00:01.686 --> 00:00:05.424
+You will learn how to add vectors, and how to use Newton's second law.
+
+00:00:06.594 --> 00:00:08.271
+A scalar has a size only.
+
+00:00:08.611 --> 00:00:12.109
+Mass, time, energy, charge and potential are scalars.
+
+00:00:12.449 --> 00:00:14.149
+Some scalars can be negative.
+
+00:00:14.569 --> 00:00:16.653
+A vector has a size and a direction.
+
+00:00:16.993 --> 00:00:22.150
+Force, velocity, acceleration, and the field strengths g, E and B are vectors.
+
+00:00:22.570 --> 00:00:24.091
+Draw a vector as an arrow.
+
+00:00:24.431 --> 00:00:28.229
+Its length shows the size, and it points in the direction of the vector.
+
+00:00:29.399 --> 00:00:32.432
+Add two forces, of four newtons and three newtons.
+
+00:00:32.772 --> 00:00:34.906
+Put the second arrow at the tip of the first.
+
+00:00:35.246 --> 00:00:37.477
+The resultant goes from the start to the end.
+
+00:00:37.897 --> 00:00:40.031
+In the same direction, add the sizes:
+
+00:00:40.251 --> 00:00:41.278
+seven newtons.
+
+00:00:41.698 --> 00:00:43.810
+At ninety degrees, use Pythagoras:
+
+00:00:44.030 --> 00:00:44.977
+five newtons.
+
+00:00:45.397 --> 00:00:48.094
+In opposite directions, subtract the sizes:
+
+00:00:48.314 --> 00:00:49.135
+one newton.
+
+00:00:49.555 --> 00:00:50.779
+Scalars are simpler:
+
+00:00:50.999 --> 00:00:52.656
+add the numbers, with their signs.
+
+00:00:53.826 --> 00:00:55.122
+Newton's second law:
+
+00:00:55.342 --> 00:00:58.973
+the resultant force equals the mass times the acceleration.
+
+00:00:59.393 --> 00:01:01.064
+F is the resultant force:
+
+00:01:01.284 --> 00:01:04.044
+the total of all the forces, with their directions.
+
+00:01:04.384 --> 00:01:05.748
+a is the acceleration:
+
+00:01:05.968 --> 00:01:07.987
+the change of velocity per second.
+
+00:01:08.407 --> 00:01:11.971
+If the resultant force is zero, the acceleration is zero.
+
+00:01:12.311 --> 00:01:16.469
+The object stays at rest, or moves in a straight line at constant speed.
+
+00:01:17.639 --> 00:01:20.573
+Weight is the gravitational force on an object:
+
+00:01:20.793 --> 00:01:21.852
+m times g.
+
+00:01:22.272 --> 00:01:28.377
+A mass of ten kilograms has a weight of 98 newtons on the Earth, and 16 newtons on the Moon.
+
+00:01:28.717 --> 00:01:29.923
+The mass is the same.
+
+00:01:30.343 --> 00:01:33.484
+Mass is in kilograms, and does not change with place.
+
+00:01:33.824 --> 00:01:36.692
+Weight is a force in newtons, and depends on g.
+
+00:01:37.862 --> 00:01:41.316
+Do not add the sizes of vectors that have different directions.
+
+00:01:41.736 --> 00:01:43.291
+Field strengths are vectors:
+
+00:01:43.511 --> 00:01:44.713
+use the directions.
+
+00:01:45.053 --> 00:01:46.405
+Potentials are scalars:
+
+00:01:46.625 --> 00:01:47.570
+add the numbers.
+
+00:01:48.740 --> 00:01:49.854
+Practice question.
+
+00:01:50.194 --> 00:01:55.075
+A drone of 2.0 kilograms has an upward thrust of thirty newtons.
+
+00:01:55.415 --> 00:01:57.164
+Calculate its acceleration.
+
+00:01:57.584 --> 00:01:58.787
+First find the weight:
+
+00:01:59.007 --> 00:02:01.325
+19.6 newtons, downwards.
+
+00:02:01.745 --> 00:02:04.314
+The two forces are opposite, so subtract.
+
+00:02:04.654 --> 00:02:07.398
+The resultant is 10.4 newtons upwards.
+
+00:02:07.818 --> 00:02:09.019
+Divide by the mass.
+
+00:02:09.359 --> 00:02:13.575
+The acceleration is 5.2 metres per second squared, upwards.
+
+00:02:14.745 --> 00:02:15.424
+Remember:
+
+00:02:15.644 --> 00:02:17.728
+a vector has a size and a direction.
+
+00:02:18.148 --> 00:02:20.278
+At ninety degrees, use Pythagoras.
+
+00:02:20.697 --> 00:02:22.368
+F is the resultant force.

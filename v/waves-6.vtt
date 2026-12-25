@@ -1,0 +1,244 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.172
+Strings and pipes.
+
+00:00:01.512 --> 00:00:08.162
+You will learn which standing waves fit, how to derive the frequencies, and what sets the speed of a wave on a string.
+
+00:00:09.332 --> 00:00:13.753
+A harmonic is a standing wave that fits the length of a string or a pipe.
+
+00:00:14.173 --> 00:00:17.762
+The fundamental is the standing wave with the lowest frequency.
+
+00:00:18.103 --> 00:00:19.596
+It is the first harmonic.
+
+00:00:20.016 --> 00:00:21.697
+The method is always the same.
+
+00:00:22.037 --> 00:00:22.640
+First:
+
+00:00:22.860 --> 00:00:25.387
+is there a node or an antinode at each end?
+
+00:00:25.727 --> 00:00:26.365
+Second:
+
+00:00:26.585 --> 00:00:28.008
+draw the pattern that fits.
+
+00:00:28.428 --> 00:00:29.020
+Third:
+
+00:00:29.240 --> 00:00:32.239
+count how many half or quarter wavelengths fit into the length.
+
+00:00:32.579 --> 00:00:33.210
+Fourth:
+
+00:00:33.430 --> 00:00:36.578
+solve for lambda, and use f equals v over lambda.
+
+00:00:37.748 --> 00:00:39.243
+A fixed end cannot move.
+
+00:00:39.583 --> 00:00:41.219
+So there is a node at each end.
+
+00:00:41.559 --> 00:00:43.396
+The first harmonic has one loop.
+
+00:00:43.816 --> 00:00:46.928
+The second harmonic has two loops, and the third has three.
+
+00:00:47.348 --> 00:00:48.942
+Each loop is half a wavelength.
+
+00:00:50.112 --> 00:00:52.505
+In general, n loops fit into the length L.
+
+00:00:52.925 --> 00:00:54.368
+Make lambda the subject.
+
+00:00:54.788 --> 00:00:56.820
+The frequency is v over lambda.
+
+00:00:57.160 --> 00:01:02.022
+So f is n v over two L, with n equal to one, two, three, and so on.
+
+00:01:03.192 --> 00:01:05.609
+At an open end the air can move freely.
+
+00:01:05.949 --> 00:01:07.809
+So there is an antinode at each end.
+
+00:01:08.229 --> 00:01:11.407
+Again, a whole number of half wavelengths fits into the length.
+
+00:01:11.747 --> 00:01:16.468
+So the formula is the same as for a string, but v is the speed of sound in air.
+
+00:01:16.888 --> 00:01:19.006
+The curves are graphs of the displacement.
+
+00:01:19.346 --> 00:01:23.403
+The air itself moves along the pipe, because sound is longitudinal.
+
+00:01:24.573 --> 00:01:27.554
+At the closed end the air cannot move, so there is a node.
+
+00:01:27.894 --> 00:01:30.186
+At the open end there is an antinode.
+
+00:01:30.606 --> 00:01:33.465
+The first pattern is a quarter of a wavelength long.
+
+00:01:33.805 --> 00:01:36.188
+The next patterns have three and five quarters.
+
+00:01:36.528 --> 00:01:37.918
+Only odd numbers fit.
+
+00:01:39.088 --> 00:01:42.124
+An odd number of quarter wavelengths fits into the length.
+
+00:01:42.544 --> 00:01:48.160
+So lambda is four L over n, and the frequency is n v over four L, for odd n only.
+
+00:01:49.330 --> 00:01:52.325
+The speed on a string is the square root of T over mu.
+
+00:01:52.745 --> 00:01:53.820
+T is the tension:
+
+00:01:54.040 --> 00:01:56.512
+the force that stretches the string, in newtons.
+
+00:01:56.852 --> 00:02:00.090
+Mu is the mass per unit length, in kilograms per metre.
+
+00:02:00.510 --> 00:02:04.283
+If a mass capital M hangs from the string, the tension is M g.
+
+00:02:05.453 --> 00:02:09.398
+Four times the tension gives twice the speed, so twice the frequency.
+
+00:02:09.818 --> 00:02:13.028
+A heavier string has a lower speed and a lower frequency.
+
+00:02:13.448 --> 00:02:18.208
+A shorter string has the same speed, but a shorter wavelength, so a higher frequency.
+
+00:02:19.378 --> 00:02:21.656
+The pitch is how high or low a note sounds.
+
+00:02:21.997 --> 00:02:24.232
+It is set by the fundamental frequency.
+
+00:02:24.652 --> 00:02:27.761
+Two instruments can play the same note, but sound different.
+
+00:02:28.101 --> 00:02:29.545
+This quality is the timbre.
+
+00:02:29.964 --> 00:02:33.479
+It is set by which harmonics are present, and how strong they are.
+
+00:02:34.649 --> 00:02:37.233
+Do not give a closed pipe a second harmonic.
+
+00:02:37.573 --> 00:02:39.557
+After f one comes three f one.
+
+00:02:39.977 --> 00:02:43.445
+And do not use 340 metres per second for a string.
+
+00:02:43.785 --> 00:02:45.452
+That is the speed of sound in air.
+
+00:02:45.792 --> 00:02:50.521
+The string and the sound have the same frequency, but different speeds and wavelengths.
+
+00:02:51.691 --> 00:02:52.742
+Exam question.
+
+00:02:53.082 --> 00:02:56.768
+A guitar string is 0.650 metres long.
+
+00:02:57.108 --> 00:03:04.347
+Its tension is two hundred newtons, and mu is 5.0 times ten to the minus four kilograms per metre.
+
+00:03:04.687 --> 00:03:09.318
+Find the fundamental frequency, and the length that gives 540 hertz.
+
+00:03:09.738 --> 00:03:10.412
+Part a.
+
+00:03:10.752 --> 00:03:11.976
+First the wave speed:
+
+00:03:12.196 --> 00:03:14.438
+632 metres per second.
+
+00:03:14.858 --> 00:03:18.518
+The fundamental has one loop, so the wavelength is twice the length.
+
+00:03:18.858 --> 00:03:21.437
+The frequency is 486 hertz.
+
+00:03:22.357 --> 00:03:23.093
+Part b.
+
+00:03:23.433 --> 00:03:26.625
+The tension and mu are the same, so the speed is the same.
+
+00:03:27.045 --> 00:03:28.675
+The length is half a wavelength.
+
+00:03:29.015 --> 00:03:31.220
+It is 0.586 metres.
+
+00:03:32.390 --> 00:03:33.467
+A second question.
+
+00:03:33.807 --> 00:03:43.673
+A string of 1.20 metres, with mu equal to 1.2 times ten to the minus three kilograms per metre, vibrates at fifty hertz.
+
+00:03:44.013 --> 00:03:45.502
+A hanging mass stretches it.
+
+00:03:45.842 --> 00:03:47.347
+Which mass gives three loops?
+
+00:03:47.767 --> 00:03:52.365
+Three loops fit into the length, so the wavelength is 0.80 metres.
+
+00:03:52.785 --> 00:03:54.732
+The speed is forty metres per second.
+
+00:03:55.652 --> 00:03:58.877
+Square the formula for the speed, and solve for the tension.
+
+00:03:59.297 --> 00:04:01.803
+The tension is 1.92 newtons.
+
+00:04:02.223 --> 00:04:03.309
+Divide by g.
+
+00:04:03.649 --> 00:04:06.518
+The mass is 0.196 kilograms.
+
+00:04:07.688 --> 00:04:08.367
+Remember:
+
+00:04:08.587 --> 00:04:11.250
+a string and an open pipe have all harmonics.
+
+00:04:11.670 --> 00:04:14.644
+A pipe closed at one end has only odd harmonics.
+
+00:04:15.064 --> 00:04:18.059
+The speed on a string is the square root of T over mu.

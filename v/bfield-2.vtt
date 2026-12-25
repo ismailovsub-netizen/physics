@@ -1,0 +1,160 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.159
+The magnetic force on a moving charge.
+
+00:00:02.499 --> 00:00:06.201
+You will learn how to calculate its size and how to find its direction.
+
+00:00:07.371 --> 00:00:10.756
+A charge that moves in a magnetic field feels a force.
+
+00:00:11.176 --> 00:00:15.132
+The size of the force is B times q times v times sine theta.
+
+00:00:15.552 --> 00:00:17.534
+B is the flux density in tesla.
+
+00:00:17.874 --> 00:00:20.428
+q is the size of the charge in coulombs.
+
+00:00:20.768 --> 00:00:22.884
+v is the speed in metres per second.
+
+00:00:23.225 --> 00:00:26.402
+Theta is the angle between the velocity and the field.
+
+00:00:27.572 --> 00:00:31.664
+When the velocity is at ninety degrees to the field, sine theta is one.
+
+00:00:32.004 --> 00:00:34.689
+The force has its largest value, B q v.
+
+00:00:35.109 --> 00:00:37.328
+At a smaller angle, the force is smaller.
+
+00:00:37.668 --> 00:00:40.068
+Parallel to the field, the force is zero.
+
+00:00:40.488 --> 00:00:43.261
+And a charge at rest feels no magnetic force.
+
+00:00:44.431 --> 00:00:47.878
+Fleming's left-hand rule gives the direction of the force.
+
+00:00:48.218 --> 00:00:52.357
+Hold your thumb, first finger and second finger at ninety degrees to each other.
+
+00:00:52.777 --> 00:00:54.711
+The first finger points along the field.
+
+00:00:55.051 --> 00:00:57.956
+The second finger points along the conventional current.
+
+00:00:58.296 --> 00:00:59.685
+The thumb shows the force.
+
+00:01:00.105 --> 00:01:04.286
+The force is always at ninety degrees to both the field and the motion.
+
+00:01:04.706 --> 00:01:06.006
+Try it with your own hand:
+
+00:01:06.226 --> 00:01:08.517
+field into the screen, current to the right.
+
+00:01:08.857 --> 00:01:09.989
+The thumb points up.
+
+00:01:11.159 --> 00:01:13.555
+The second finger shows conventional current.
+
+00:01:13.895 --> 00:01:17.084
+That is the direction in which a positive charge moves.
+
+00:01:17.504 --> 00:01:21.445
+For a positive charge, point the second finger along the velocity.
+
+00:01:21.785 --> 00:01:24.674
+Here the field is into the page, and the force is up.
+
+00:01:25.094 --> 00:01:28.902
+For an electron, point the second finger opposite to the velocity.
+
+00:01:29.242 --> 00:01:31.500
+So the force is in the opposite direction:
+
+00:01:31.720 --> 00:01:32.306
+down.
+
+00:01:33.476 --> 00:01:37.787
+For an electron, do not point the second finger in the direction of its motion.
+
+00:01:38.127 --> 00:01:40.435
+This gives the wrong direction for the force.
+
+00:01:40.855 --> 00:01:42.397
+Do not use the right hand here.
+
+00:01:42.737 --> 00:01:45.909
+The left hand is for the force on a charge or a current.
+
+00:01:46.329 --> 00:01:48.482
+And put in only the size of the charge.
+
+00:01:48.822 --> 00:01:51.991
+You find the direction with the rule, not with a minus sign.
+
+00:01:53.161 --> 00:01:54.212
+Exam question.
+
+00:01:54.552 --> 00:02:00.128
+An electron moves to the right at 2.0 times ten to the six metres per second.
+
+00:02:00.468 --> 00:02:04.628
+The field is 0.050 tesla, into the page.
+
+00:02:04.968 --> 00:02:07.474
+Find the size and the direction of the force.
+
+00:02:07.894 --> 00:02:12.208
+The velocity is at ninety degrees to the field, so F equals B q v.
+
+00:02:12.628 --> 00:02:13.666
+Put in the numbers.
+
+00:02:14.006 --> 00:02:18.063
+The force is 1.6 times ten to the minus fourteen newtons.
+
+00:02:18.983 --> 00:02:20.011
+Now the direction.
+
+00:02:20.352 --> 00:02:22.058
+The electron moves to the right.
+
+00:02:22.478 --> 00:02:25.864
+It is negative, so the conventional current is to the left.
+
+00:02:26.284 --> 00:02:27.112
+Left hand:
+
+00:02:27.332 --> 00:02:30.338
+first finger into the page, second finger to the left.
+
+00:02:30.678 --> 00:02:31.928
+The thumb points down.
+
+00:02:33.097 --> 00:02:33.777
+Remember:
+
+00:02:33.997 --> 00:02:38.489
+the force is B q v when the velocity is at ninety degrees to the field.
+
+00:02:38.909 --> 00:02:39.737
+Left hand:
+
+00:02:39.957 --> 00:02:43.152
+first finger field, second finger current, thumb force.
+
+00:02:43.572 --> 00:02:46.655
+For an electron, the current is opposite to the motion.

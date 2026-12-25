@@ -1,0 +1,160 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.411
+The force on a wire in a magnetic field:
+
+00:00:02.631 --> 00:00:06.537
+the formula, the direction, and an experiment that measures the field.
+
+00:00:07.707 --> 00:00:09.318
+A current is moving charge.
+
+00:00:09.658 --> 00:00:13.269
+So a wire with a current in a magnetic field feels a force.
+
+00:00:13.689 --> 00:00:16.641
+The force is B times I times L times sine theta.
+
+00:00:17.061 --> 00:00:18.599
+I is the current in amperes.
+
+00:00:18.939 --> 00:00:22.325
+L is the length of the wire inside the field, in metres.
+
+00:00:22.665 --> 00:00:25.442
+Theta is the angle between the wire and the field.
+
+00:00:26.613 --> 00:00:30.372
+At ninety degrees to the field, the force has its largest value:
+
+00:00:30.593 --> 00:00:31.378
+B I L.
+
+00:00:31.798 --> 00:00:35.079
+If the wire is parallel to the field, the force is zero.
+
+00:00:35.499 --> 00:00:40.491
+For capital N wires side by side, for example in a coil, multiply by N.
+
+00:00:41.661 --> 00:00:43.288
+Use Fleming's left-hand rule.
+
+00:00:43.628 --> 00:00:47.075
+Hold the thumb and two fingers at ninety degrees to each other.
+
+00:00:47.495 --> 00:00:49.183
+The first finger shows the field.
+
+00:00:49.523 --> 00:00:51.322
+The second finger shows the current.
+
+00:00:51.662 --> 00:00:53.052
+The thumb shows the force.
+
+00:00:53.472 --> 00:00:56.928
+Turn your whole hand until the first two fingers fit the question.
+
+00:00:57.268 --> 00:00:58.862
+Then read the force from your thumb.
+
+00:01:00.032 --> 00:01:01.632
+This experiment measures B.
+
+00:01:01.972 --> 00:01:06.203
+A magnet stands on a balance, and the wire is held still between the poles.
+
+00:01:06.623 --> 00:01:07.813
+Switch on the current.
+
+00:01:08.153 --> 00:01:09.750
+The field pushes the wire up.
+
+00:01:10.170 --> 00:01:14.662
+By Newton's third law, the wire pushes the magnet down with an equal force.
+
+00:01:15.002 --> 00:01:18.003
+So the reading of the balance increases by delta m.
+
+00:01:18.923 --> 00:01:22.322
+The extra force on the balance is delta m times g.
+
+00:01:22.662 --> 00:01:24.733
+It is equal to the force on the wire.
+
+00:01:25.153 --> 00:01:26.416
+Make B the subject.
+
+00:01:26.836 --> 00:01:32.653
+If the current is reversed, the wire is pushed down, the magnet is pushed up, and the reading decreases.
+
+00:01:33.823 --> 00:01:39.233
+With an alternating current, the direction of the force changes each time the current reverses.
+
+00:01:39.573 --> 00:01:43.009
+So the wire vibrates, with the same frequency as the current.
+
+00:01:44.179 --> 00:01:47.146
+Each wire is in the other wire's magnetic field.
+
+00:01:47.486 --> 00:01:51.007
+So two parallel wires with currents push or pull each other.
+
+00:01:51.427 --> 00:01:53.037
+Currents in the same direction:
+
+00:01:53.257 --> 00:01:54.386
+the wires attract.
+
+00:01:54.806 --> 00:01:56.624
+Currents in opposite directions:
+
+00:01:56.844 --> 00:01:57.910
+the wires repel.
+
+00:01:59.080 --> 00:02:03.032
+L is only the length inside the field, not the length of the whole wire.
+
+00:02:03.452 --> 00:02:06.962
+And change grams to kilograms before you calculate the force.
+
+00:02:08.132 --> 00:02:09.183
+Exam question.
+
+00:02:09.523 --> 00:02:16.142
+A wire of length six centimetres carries four amperes, at ninety degrees to the field of a magnet on a balance.
+
+00:02:16.482 --> 00:02:19.245
+The reading rises by 1.53 grams.
+
+00:02:19.585 --> 00:02:20.404
+Find B.
+
+00:02:20.824 --> 00:02:22.417
+First the force on the magnet:
+
+00:02:22.637 --> 00:02:27.086
+delta m times g is 0.0150 newtons.
+
+00:02:27.506 --> 00:02:31.536
+The force on the wire has the same size, because of Newton's third law.
+
+00:02:31.956 --> 00:02:34.577
+Divide by I and by L, with L in metres.
+
+00:02:34.917 --> 00:02:37.361
+B is 0.063 tesla.
+
+00:02:38.530 --> 00:02:39.209
+Remember:
+
+00:02:39.429 --> 00:02:43.321
+the force on a wire at ninety degrees to the field is B I L.
+
+00:02:43.741 --> 00:02:44.897
+Use the left hand:
+
+00:02:45.117 --> 00:02:48.312
+first finger field, second finger current, thumb force.
+
+00:02:48.732 --> 00:02:51.914
+On a balance, B I L equals delta m times g.

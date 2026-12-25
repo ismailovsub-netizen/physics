@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.017
+Circular paths in a magnetic field.
+
+00:00:02.358 --> 00:00:07.407
+You will learn why the path is a circle, and how to calculate its radius and its period.
+
+00:00:08.577 --> 00:00:12.456
+A positive charge moves at ninety degrees to a magnetic field.
+
+00:00:12.796 --> 00:00:14.573
+Here the field points into the page.
+
+00:00:14.993 --> 00:00:18.695
+The magnetic force is always at ninety degrees to the velocity.
+
+00:00:19.115 --> 00:00:20.584
+So the force does no work.
+
+00:00:20.924 --> 00:00:23.670
+The speed and the kinetic energy stay constant.
+
+00:00:24.090 --> 00:00:29.249
+The size of the force is constant too, and it changes only the direction of the motion.
+
+00:00:29.669 --> 00:00:35.543
+A force of constant size, always at ninety degrees to the velocity, is a centripetal force.
+
+00:00:35.883 --> 00:00:37.153
+The path is a circle.
+
+00:00:38.323 --> 00:00:39.551
+Start with the principle:
+
+00:00:39.771 --> 00:00:42.706
+the magnetic force provides the centripetal force.
+
+00:00:43.126 --> 00:00:45.769
+B q v equals m v squared over r.
+
+00:00:46.189 --> 00:00:47.794
+Divide both sides by v.
+
+00:00:48.134 --> 00:00:49.663
+Then make r the subject.
+
+00:00:50.833 --> 00:00:51.951
+Look at the formula.
+
+00:00:52.291 --> 00:00:54.104
+m and v are in the numerator.
+
+00:00:54.524 --> 00:00:57.916
+A higher speed, or a larger mass, gives a larger circle.
+
+00:00:58.336 --> 00:01:02.037
+A stronger field, or a larger charge, gives a smaller circle.
+
+00:01:03.207 --> 00:01:05.829
+The period is the time for one complete circle:
+
+00:01:06.049 --> 00:01:07.388
+two pi r over v.
+
+00:01:07.808 --> 00:01:09.290
+Put in the formula for r.
+
+00:01:09.630 --> 00:01:10.990
+The speed v cancels.
+
+00:01:11.410 --> 00:01:13.373
+Half a circle takes half of this time.
+
+00:01:14.543 --> 00:01:18.143
+Compare a slow particle and a fast particle in the same field.
+
+00:01:18.563 --> 00:01:23.156
+The fast particle has a longer path, but it covers this path in the same time.
+
+00:01:23.576 --> 00:01:26.996
+So the period does not depend on the speed or on the radius.
+
+00:01:27.336 --> 00:01:29.398
+This is important for the cyclotron.
+
+00:01:30.568 --> 00:01:34.298
+What happens if the charge enters at an angle theta to the field?
+
+00:01:34.638 --> 00:01:36.708
+Split the velocity into two parts.
+
+00:01:37.128 --> 00:01:41.423
+The part at ninety degrees to the field, v sine theta, makes a circle.
+
+00:01:42.228 --> 00:01:45.989
+The part along the field, v cosine theta, feels no force.
+
+00:01:46.329 --> 00:01:47.581
+So it stays constant.
+
+00:01:48.001 --> 00:01:49.499
+Together they give a helix:
+
+00:01:49.719 --> 00:01:53.128
+a path that goes round in circles while it also moves forward.
+
+00:01:53.601 --> 00:01:56.944
+The distance moved forward in one period is called the pitch.
+
+00:01:58.114 --> 00:02:01.280
+Do not say that the magnetic field makes the charge faster.
+
+00:02:01.620 --> 00:02:03.321
+The magnetic force does no work.
+
+00:02:03.661 --> 00:02:06.085
+Only an electric field can change the speed.
+
+00:02:06.505 --> 00:02:08.290
+In a proof, start with the sentence:
+
+00:02:08.510 --> 00:02:11.445
+the magnetic force provides the centripetal force.
+
+00:02:12.615 --> 00:02:13.666
+Exam question.
+
+00:02:14.006 --> 00:02:18.186
+Electrons are accelerated from rest through one thousand five hundred volts.
+
+00:02:18.526 --> 00:02:22.388
+They enter a field of 2.5 millitesla at ninety degrees.
+
+00:02:22.728 --> 00:02:24.486
+Find the radius and the period.
+
+00:02:24.906 --> 00:02:26.134
+First find the speed.
+
+00:02:26.474 --> 00:02:29.586
+The work done equals the gain in kinetic energy.
+
+00:02:30.006 --> 00:02:31.044
+Put in the numbers.
+
+00:02:31.384 --> 00:02:35.875
+The speed is 2.30 times ten to the seven metres per second.
+
+00:02:36.795 --> 00:02:37.845
+Now the radius.
+
+00:02:38.185 --> 00:02:39.915
+Change millitesla to tesla.
+
+00:02:40.255 --> 00:02:43.333
+The radius is 0.052 metres.
+
+00:02:43.753 --> 00:02:44.729
+Then the period.
+
+00:02:45.069 --> 00:02:48.488
+It is 1.4 times ten to the minus eight seconds.
+
+00:02:49.658 --> 00:02:50.337
+Remember:
+
+00:02:50.557 --> 00:02:53.492
+the magnetic force provides the centripetal force.
+
+00:02:53.912 --> 00:02:56.023
+The period does not depend on the speed.
+
+00:02:56.443 --> 00:02:59.714
+The magnetic force does no work, so the speed is constant.

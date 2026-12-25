@@ -1,5 +1,5 @@
 // Keeps the whole app on the phone. build.py writes the version, so each new build replaces the old copy.
-const CACHE = 'physics-5749a53825';
+const CACHE = 'physics-e5d98a0955';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)
   .then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));

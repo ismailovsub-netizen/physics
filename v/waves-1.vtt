@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.952
+What a wave is.
+
+00:00:01.292 --> 00:00:07.148
+You will learn the quantities that describe a wave, the wave equation, and how to read the two wave graphs.
+
+00:00:08.318 --> 00:00:13.104
+A wave is a regular oscillation that transfers energy from place to place.
+
+00:00:13.524 --> 00:00:15.044
+Watch the orange particle.
+
+00:00:15.385 --> 00:00:17.691
+It moves up and down about a fixed position.
+
+00:00:18.031 --> 00:00:19.737
+It does not travel with the wave.
+
+00:00:20.907 --> 00:00:26.939
+In a transverse wave, the oscillation is at ninety degrees to the direction in which the wave travels.
+
+00:00:27.279 --> 00:00:29.621
+Examples are light, and waves on a string.
+
+00:00:30.041 --> 00:00:35.673
+In a longitudinal wave, the oscillation is parallel to the direction in which the wave travels.
+
+00:00:36.013 --> 00:00:37.577
+Sound is longitudinal.
+
+00:00:37.997 --> 00:00:41.569
+A compression is a region where the particles are close together.
+
+00:00:41.909 --> 00:00:44.855
+A rarefaction is a region where they are far apart.
+
+00:00:46.025 --> 00:00:50.163
+Displacement y is the distance of a particle from its rest position.
+
+00:00:50.503 --> 00:00:53.999
+The amplitude, capital A, is the maximum displacement.
+
+00:00:54.419 --> 00:01:00.524
+The wavelength, lambda, is the distance between two neighbouring points in phase, for example two crests.
+
+00:01:00.944 --> 00:01:01.916
+In phase means:
+
+00:01:02.136 --> 00:01:05.109
+at the same stage of the oscillation at the same time.
+
+00:01:06.279 --> 00:01:10.962
+The period, capital T, is the time for one full oscillation, in seconds.
+
+00:01:11.302 --> 00:01:15.679
+The frequency, f, is the number of oscillations per second, in hertz.
+
+00:01:16.099 --> 00:01:18.505
+So the frequency is one over the period.
+
+00:01:19.675 --> 00:01:22.582
+The wave speed is the frequency times the wavelength.
+
+00:01:23.002 --> 00:01:23.700
+The reason:
+
+00:01:23.920 --> 00:01:27.643
+in one period T, the wave moves forward by one wavelength.
+
+00:01:28.813 --> 00:01:30.566
+A wave enters a new medium.
+
+00:01:30.906 --> 00:01:33.944
+The medium is the material in which the wave travels.
+
+00:01:34.364 --> 00:01:37.673
+The source sets the frequency, and the medium sets the speed.
+
+00:01:38.093 --> 00:01:43.161
+So in a new medium the frequency stays the same, but the speed and the wavelength change.
+
+00:01:44.331 --> 00:01:46.879
+The upper graph shows one particle over time.
+
+00:01:47.219 --> 00:01:49.940
+The lower graph shows the whole wave at one moment.
+
+00:01:50.360 --> 00:01:53.729
+They look the same, so read the horizontal axis first.
+
+00:01:54.069 --> 00:01:56.756
+On a time axis, one repeat is the period.
+
+00:01:57.096 --> 00:01:59.982
+On a distance axis, one repeat is the wavelength.
+
+00:02:01.152 --> 00:02:05.214
+The phase difference tells how far one oscillation is ahead of another.
+
+00:02:05.554 --> 00:02:07.123
+It is measured in radians.
+
+00:02:07.463 --> 00:02:09.160
+One full cycle is two pi.
+
+00:02:09.580 --> 00:02:15.305
+It is two pi times delta x over lambda, where delta x is the distance between the two points.
+
+00:02:15.725 --> 00:02:18.025
+These two points are one wavelength apart.
+
+00:02:18.365 --> 00:02:21.347
+The phase difference is two pi, so they are in phase.
+
+00:02:21.767 --> 00:02:23.658
+Now they are half a wavelength apart.
+
+00:02:23.998 --> 00:02:27.123
+The phase difference is pi, so they are in antiphase:
+
+00:02:27.343 --> 00:02:29.773
+one is at a crest when the other is at a trough.
+
+00:02:30.943 --> 00:02:32.809
+A particle of the wave oscillates.
+
+00:02:33.149 --> 00:02:35.872
+At the maximum displacement, its speed is zero.
+
+00:02:36.212 --> 00:02:38.892
+At the rest position, its speed is largest.
+
+00:02:39.312 --> 00:02:42.614
+The maximum speed is omega A, or two pi f A.
+
+00:02:42.954 --> 00:02:46.221
+This is the speed of the particle, not the speed of the wave.
+
+00:02:47.391 --> 00:02:50.292
+Do not read a wavelength from a graph with a time axis.
+
+00:02:50.632 --> 00:02:51.760
+It gives the period.
+
+00:02:52.100 --> 00:02:54.617
+Use the wave equation to find the wavelength.
+
+00:02:55.786 --> 00:02:56.837
+Exam question.
+
+00:02:57.177 --> 00:02:59.528
+A sound gives this trace on an oscilloscope:
+
+00:02:59.748 --> 00:03:01.960
+three full cycles across six divisions.
+
+00:03:02.301 --> 00:03:07.242
+The time-base is 2.0 times ten to the minus four seconds per division.
+
+00:03:07.582 --> 00:03:10.927
+The speed of sound is 340 metres per second.
+
+00:03:11.267 --> 00:03:13.347
+Find the frequency and the wavelength.
+
+00:03:13.767 --> 00:03:16.564
+Six divisions take 1.2 milliseconds.
+
+00:03:16.904 --> 00:03:18.843
+This is the time for three cycles.
+
+00:03:19.263 --> 00:03:21.151
+Divide by three to get the period.
+
+00:03:22.071 --> 00:03:24.355
+The frequency is one over the period.
+
+00:03:24.695 --> 00:03:26.526
+It is two thousand five hundred hertz.
+
+00:03:26.946 --> 00:03:28.693
+The wavelength is v over f.
+
+00:03:29.033 --> 00:03:31.308
+It is 0.136 metres.
+
+00:03:31.728 --> 00:03:34.112
+Measure over several cycles and divide.
+
+00:03:34.452 --> 00:03:36.442
+This is more accurate than one cycle.
+
+00:03:37.612 --> 00:03:38.291
+Remember:
+
+00:03:38.511 --> 00:03:41.031
+the wave speed is frequency times wavelength.
+
+00:03:41.451 --> 00:03:44.760
+The source sets the frequency, and the medium sets the speed.
+
+00:03:45.180 --> 00:03:46.879
+Read the horizontal axis:
+
+00:03:47.099 --> 00:03:50.002
+time gives the period, distance gives the wavelength.
