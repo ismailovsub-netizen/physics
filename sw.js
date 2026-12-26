@@ -1,6 +1,6 @@
 importScripts('offline-videos-sw.js');   // plays the downloaded videos
 // Keeps the whole app on the phone. build.py writes the version, so each new build replaces the old copy.
-const CACHE = 'physics-b5b3684d70';
+const CACHE = 'physics-4896b84fa4';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)
   .then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
