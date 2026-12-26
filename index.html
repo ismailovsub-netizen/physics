@@ -997,11 +997,173 @@ function ask(page, z, head, done) {
 }
 
 const VIDEOS = {'bfield-1': '3:06', 'bfield-2': '2:47', 'bfield-3': '3:01', 'bfield-4': '4:34', 'bfield-5': '2:53', 'bfield-6': '3:22', 'efield-1': '4:59', 'efield-2': '5:23', 'efield-3': '3:46', 'efield-4': '3:29', 'efield-5': '3:53', 'fields-1': '2:45', 'grav-1': '4:23', 'grav-2': '4:40', 'grav-3': '3:04', 'grav-4': '4:15', 'grav-5': '4:02', 'grav-6': '3:06', 'ind-1': '2:18', 'ind-2': '5:12', 'ind-3': '4:00', 'ind-4': '3:56', 'ind-5': '3:50', 'toolkit-1': '2:49', 'toolkit-2': '2:23', 'toolkit-3': '2:21', 'toolkit-4': '2:38', 'toolkit-5': '2:04', 'toolkit-6': '2:38', 'waves-1': '3:51', 'waves-2': '2:32', 'waves-3': '3:47', 'waves-4': '2:12', 'waves-5': '2:31', 'waves-6': '4:19', 'waves-7': '4:02'};   // lesson id: length
-const film = l => VIDEOS[l.id] ? `<div class="film"><b>Lesson video, ${VIDEOS[l.id]}</b><video data-id="${l.id}" controls playsinline preload="none" poster="v/${l.id}.jpg" src="v/${l.id}.mp4"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video><p class="note">Needs internet. <a href="v/${l.id}.mp4" download="${l.name.replace(/[^\w ]/g, '')}.mp4">Download it</a> to watch it offline.</p></div>` : '';
+const FILM_FILES = {'bfield-1': [6249200, '936dc27f'], 'bfield-2': [4106115, '75944d3f'], 'bfield-3': [6095239, '6d49f243'], 'bfield-4': [7086410, '9fe85f1b'], 'bfield-5': [4832453, '973db1c2'], 'bfield-6': [5175046, '271ec91e'], 'efield-1': [9384361, '11fb3799'], 'efield-2': [9498002, 'c3ec551c'], 'efield-3': [5552970, '956e4935'], 'efield-4': [5329423, 'c2f5c4ed'], 'efield-5': [6178203, '602721d7'], 'fields-1': [4855019, 'fe35cb1b'], 'grav-1': [7748204, '82a24c8d'], 'grav-2': [8471859, '80a93cde'], 'grav-3': [4852476, '415f1977'], 'grav-4': [7596769, '956f9583'], 'grav-5': [7117646, '69c61d22'], 'grav-6': [4708641, 'c25812f8'], 'ind-1': [4197209, '40ad409e'], 'ind-2': [8701784, '9f7c8f6a'], 'ind-3': [5760923, 'f981fa37'], 'ind-4': [6213863, 'db101826'], 'ind-5': [5430528, '7c5c771a'], 'toolkit-1': [3532048, 'b70b6f4d'], 'toolkit-2': [3209120, 'bdcb3297'], 'toolkit-3': [3292258, '09ceeacc'], 'toolkit-4': [3895547, '87687250'], 'toolkit-5': [2755690, 'c18381aa'], 'toolkit-6': [3661770, '4dc1bb62'], 'waves-1': [7907153, '6c0402a8'], 'waves-2': [8262946, '411c58a3'], 'waves-3': [7656515, '2c00b9d4'], 'waves-4': [3425517, '0cd4de3e'], 'waves-5': [6885663, '24573cec'], 'waves-6': [9483562, '1f54023f'], 'waves-7': [7243588, 'bebf0074']};   // lesson id: bytes, version
+// Lesson videos on the phone. The same file is used in all five apps; the master copy is standards/offline-videos.js in the school project files.
+// The app gives <video data-film="<lesson id>"> without a src, <div data-offline></div> on its Videos page, and FILES {id: [bytes, version]}.
+// A download is kept as plain bytes in IndexedDB. offline-videos-sw.js plays it in parts, as the site does, because Safari's engine often fails on a video in a blob: address. A blob is the second try.
+function offlineVideos(APP, FILES, MAIN = 'btn', SOFT = 'btn soft') {
+  const IDS = Object.keys(FILES), saved = new Map(), urls = [];   // saved: id -> version on this phone
+  let folder = false, job = null, note = '', ready = false, usable = true;
+  const mb = n => (n / 1e6 < 10 ? (n / 1e6).toFixed(1) : Math.round(n / 1e6)) + ' MB';
+  const size = ids => mb(ids.reduce((n, id) => n + FILES[id][0], 0)), fresh = id => saved.get(id) === FILES[id][1];
+  const phone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const installed = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+
+  // ---- storage: 'films' holds the bytes, 'have' the versions, so that opening the app reads no video
+  const wait = r => new Promise((ok, no) => { r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  let opened;
+  const db = () => opened ||= new Promise((ok, no) => {
+    const r = indexedDB.open(APP + '-videos', 1);
+    r.onupgradeneeded = () => { r.result.createObjectStore('films'); r.result.createObjectStore('have'); };
+    r.onsuccess = () => { r.result.onclose = () => { opened = null; }; ok(r.result); }; r.onerror = () => no(r.error);
+  }).catch(e => { opened = null; throw e; });
+  const write = async f => { const t = (await db()).transaction(['films', 'have'], 'readwrite'); await new Promise((ok, no) => { t.oncomplete = ok; t.onabort = t.onerror = () => no(t.error); f(t.objectStore('films'), t.objectStore('have')); }); };
+  const read = async id => wait((await db()).transaction('films').objectStore('films').get(id));
+
+  // ---- download: reads the bytes itself, because a dropped mobile connection can go silent without an error
+  async function bytes(url, signal, seen = () => {}) {
+    const c = new AbortController(), stop = () => c.abort(); let timer; signal?.addEventListener('abort', stop);
+    const alive = () => { clearTimeout(timer); timer = setTimeout(stop, 30000); };
+    try {
+      if (signal?.aborted) throw new Error('stopped');
+      alive(); const r = await fetch(url, { signal: c.signal, cache: 'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status);
+      const parts = [], rd = r.body.getReader(); let n = 0;
+      for (let x; !(x = await rd.read()).done;) { alive(); parts.push(x.value); n += x.value.length; seen(n); }
+      const want = +r.headers.get('content-length'); if (want && !r.headers.get('content-encoding') && want !== n) throw new Error('incomplete');
+      const all = new Uint8Array(n); let at = 0; for (const p of parts) { all.set(p, at); at += p.length; } return all.buffer;
+    } finally { clearTimeout(timer); signal?.removeEventListener('abort', stop); }
+  }
+  async function get(id, signal, seen) {
+    const v = '?v=' + FILES[id][1];
+    for (let go = 1; ; go++) try {
+      const film = { mp4: await bytes(`v/${id}.mp4${v}`, signal, seen) };
+      for (const x of ['vtt', 'jpg']) film[x] = await bytes(`v/${id}.${x}${v}`, signal).catch(() => null);   // captions and picture are extras
+      if (signal?.aborted) throw new Error('stopped');
+      return film;
+    } catch (e) { if (go === 3 || signal?.aborted) throw e; await new Promise(r => setTimeout(r, 1500 * go)); }
+  }
+  const keep = (id, film) => write((f, h) => { f.put(film, id); h.put(FILES[id][1], id); }).then(() => { saved.set(id, FILES[id][1]); navigator.storage?.persist?.().catch(() => {}); });
+  const why = e => e?.name === 'QuotaExceededError' ? 'There is no room left on this phone for more videos. Free some space, then carry on.'
+    : /^HTTP/.test(e?.message) ? 'A video could not be found on the site. Close the app, open it again and retry.'
+    : e?.name && /InvalidState|Unknown|Security|Data(Clone)?Error|NotFound/.test(e.name) ? 'This browser did not let the app keep the video. A private tab cannot keep downloads.' : 'The download stopped. Check your internet, then tap the button to carry on.';
+  async function download(ids) {
+    if (job) return;
+    const j = job = { stop: new AbortController(), ids, k: 0, now: 0, done: 0 }; note = ''; draw();
+    let lock; const awake = () => navigator.wakeLock?.request('screen').then(l => { lock = l; if (job !== j) l.release(); }).catch(() => {});   // a locked phone pauses the download
+    const back = () => { if (!document.hidden) awake(); }; awake(); document.addEventListener('visibilitychange', back);
+    try {
+      for (const id of ids) { j.id = id; j.now = 0; await keep(id, await get(id, j.stop.signal, n => { j.now = n; draw(); })); j.k++; j.done += FILES[id][0]; draw(); }
+    } catch (e) { if (!j.stop.signal.aborted) note = why(e); }
+    job = null; lock?.release(); document.removeEventListener('visibilitychange', back); draw();
+  }
+
+  // ---- drawing: runs after every change of the page and only touches what differs
+  const put = (el, html) => { if (el.ovHtml !== html) { el.ovHtml = html; el.innerHTML = html; } };
+  const progress = () => `<progress aria-label="Download progress"></progress><p class="ov-now"></p><button type="button" class="${SOFT}" data-ov="stop">Stop</button>`;
+  function numbers() {   // changes only the numbers: a button that is replaced under the finger misses the tap
+    if (!job) return; const all = job.ids.reduce((n, id) => n + FILES[id][0], 0), at = job.done + job.now;
+    document.querySelectorAll('.ov-now').forEach(p => { p.previousElementSibling.max = all; p.previousElementSibling.value = at; const t = `${job.ids.length > 1 ? `Video ${job.k + 1} of ${job.ids.length}: ` : ''}${mb(at)} of ${mb(all)}. Keep this app open.`; if (p.textContent !== t) p.textContent = t; });   // an unneeded write would wake the observer for ever
+  }
+  const alert = () => note ? `<p role="alert">${note}</p>` : '';
+  function panel() {
+    const left = IDS.filter(id => !fresh(id)), n = saved.size;
+    return `<div class="ov-seg" role="group" aria-label="Which videos to show"><button type="button" data-ov="all" aria-pressed="${!folder}">All (${IDS.length})</button><button type="button" data-ov="folder" aria-pressed="${folder}">Downloaded (${n})</button></div>`
+      + (!usable ? '<p role="alert">This browser cannot keep videos. A private tab does not allow it. Open the app from its Home Screen icon.</p>'
+      : job ? progress() : (left.length ? `<button type="button" class="${MAIN}" data-ov="get">Download ${n ? `the other ${left.length} videos` : 'all videos'} (${size(left)})</button>` : `<p>All ${IDS.length} videos are on this phone and play without internet.</p>`)
+        + (n && folder ? `<button type="button" class="${SOFT}" data-ov="clear">Remove the downloaded videos (${size([...saved.keys()].filter(id => FILES[id]))})</button>` : '')) + alert()
+      + (phone && !installed && !n ? '<p>Download them in the app that you open from your Home Screen. A browser tab and the Home Screen app keep separate downloads.</p>' : '')
+      + (folder && !n ? '<p>Nothing is downloaded yet.</p>' : '');
+  }
+  const ROWS = '[href^="#video-"],[href^="#v-"],[data-act^="video:"],[data-video]';
+  const idOf = el => el.dataset.video || (el.dataset.act || el.hash).replace(/^(#video-|#v-|video:)/, '');
+  let queued = false;
+  function draw() { if (!queued) { queued = true; setTimeout(() => { queued = false; paint(); }, 60); } }
+  function paint() {
+    if (!ready) return;
+    const box = document.querySelector('[data-offline]'); if (box) put(box, panel());
+    const lists = new Set();
+    document.querySelectorAll(ROWS).forEach(el => {
+      const list = el.closest('.list'), id = idOf(el); if (!list || !FILES[id]) return;
+      const has = saved.has(id), tag = el.querySelector('.ov-tag');
+      if (has && !tag) el.lastElementChild.insertAdjacentHTML('beforebegin', '<b class="ov-tag" role="img" aria-label="Downloaded">↓</b>'); else if (!has && tag) tag.remove();
+      if (box) { const li = el.closest('li') || el; li.style.display = folder && !has ? 'none' : ''; lists.add(list); }
+    });
+    lists.forEach(l => { const d = folder && ![...l.querySelectorAll(ROWS)].some(el => saved.has(idOf(el))) ? 'none' : ''; l.style.display = l.previousElementSibling.style.display = d; });
+    document.querySelectorAll('.ov-one').forEach(el => { const id = el.dataset.id;
+      put(el, el.say ? `<p role="status">${el.say}</p>${el.retry ? `<button type="button" class="${SOFT}" data-ov="retry">Try again</button>` : ''}` : !usable ? '' : fresh(id) ? '<p>Downloaded. It plays without internet.</p>'
+        : job ? (job.id === id && job.ids.length === 1 ? progress() : '<p>Other videos are downloading.</p>') : `<button type="button" class="${SOFT}" data-ov="one">Download this video (${mb(FILES[id][0])})</button>${alert()}`); });
+    numbers();
+  }
+
+  // ---- playing: from the phone when it is there, else from the site; if the site's stream fails, fetch the whole file and play that
+  const link = (buf, type) => { const u = URL.createObjectURL(new Blob([buf], { type })); urls.push(u); return u; };
+  const viaSw = () => !!navigator.serviceWorker?.controller;
+  function show(v, film) {   // film: the bytes, or nothing to let the service worker read them
+    urls.splice(0).forEach(u => URL.revokeObjectURL(u));   // one video is on screen at a time
+    const id = v.dataset.film, src = (x, type) => film ? film[x] && link(film[x], type) : `v/${id}.${x}?saved=${APP}&v=${saved.get(id)}`;
+    const t = v.querySelector('track'), vtt = src('vtt', 'text/vtt'), jpg = src('jpg', 'image/jpeg'); if (t && vtt) t.src = vtt; if (jpg) v.poster = jpg;
+    const going = !v.paused || v.autoplay; v.preload = 'auto'; v.src = src('mp4', 'video/mp4'); v.load();
+    if (going) v.play().catch(() => {});   // the tap may have come before the file was read
+  }
+  async function start(v) {
+    const id = v.dataset.film, box = v.ovBox, say = (t, retry) => { box.say = t; box.retry = retry; draw(); };
+    let from = '', busy = false, tries = 0, timer;
+    const whole = async () => {
+      if (busy) return; busy = true; clearTimeout(timer);
+      try {
+        say('Loading the whole video first.'); let last = 0;
+        const film = await get(id, null, n => { if (n - last > 2e5) { last = n; say(`Loading the whole video first: ${mb(n)} of ${mb(FILES[id][0])}.`); } });
+        if (usable) await keep(id, film).catch(() => {});   // it still plays now, even if the phone cannot keep it
+        if (!v.isConnected) return; from = 'phone'; tries = 0; show(v, saved.has(id) && viaSw() ? null : film); say(''); v.play().catch(() => {});
+      } catch { say(navigator.onLine === false ? 'You have no internet, and this video is not downloaded.' : 'The video did not load. Check your internet.', true); } finally { busy = false; }
+    };
+    const stream = () => { from = 'site'; v.src = `v/${id}.mp4?v=${FILES[id][1]}`; };
+    box.again = whole;
+    v.addEventListener('error', async () => {
+      if (!v.isConnected || busy) return;
+      if (from === 'phone') { const film = tries++ < 2 && await read(id).catch(() => null); if (!v.isConnected) return; if (film) show(v, film); else stream(); } else if (from === 'site') whole();
+    });
+    v.addEventListener('play', () => { clearTimeout(timer); if (from === 'site') timer = setTimeout(() => { if (v.isConnected && !v.readyState) whole(); }, 15000); });
+    if (ready && !saved.has(id)) return stream();   // at once, so that the tap still counts as permission to play sound
+    await loaded; const has = saved.has(id), film = has && !viaSw() && await read(id).catch(() => null);
+    if (!v.isConnected) return;
+    if (film || has && viaSw()) { from = 'phone'; show(v, film); } else stream();
+  }
+  function scan() {
+    document.querySelectorAll('video[data-film]').forEach(v => { if (v.ovBox || !FILES[v.dataset.film]) return;
+      const box = v.ovBox = document.createElement('div'); box.className = 'ov-one'; box.dataset.id = v.dataset.film; v.after(box); start(v); });
+    paint();
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest?.('[data-ov]'); if (!b) return; const a = b.dataset.ov, one = b.closest('.ov-one');
+    if (a === 'all' || a === 'folder') { folder = a === 'folder'; paint(); }
+    else if (a === 'get') download(IDS.filter(id => !fresh(id)));
+    else if (a === 'one') download([one.dataset.id]);
+    else if (a === 'retry') one.again();
+    else if (a === 'stop') job?.stop.abort();
+    else if (a === 'clear' && confirm('Remove all downloaded videos from this phone? You can download them again.')) write((f, h) => { f.clear(); h.clear(); }).then(() => { saved.clear(); draw(); });
+  });
+  document.head.insertAdjacentHTML('beforeend', `<style>
+[data-offline]{display:grid;gap:12px;margin:14px 0 18px}[data-offline] p,.ov-one p{margin:0;font-size:.9375rem;line-height:1.4}
+.ov-one{display:grid;gap:10px;margin:10px 0;width:100%}[data-offline] .btn,.ov-one .btn{width:100%;margin:0}
+.ov-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:var(--fill)}
+.ov-seg button{min-height:44px;border:0;border-radius:11px;background:none;color:inherit;font:inherit;font-weight:600;padding:4px 6px;text-align:center}.ov-seg [aria-pressed=true]{background:var(--ov-on)}
+:root{--ov-on:#fff}@media(prefers-color-scheme:dark){:root{--ov-on:#5a5a60}}:root:is([data-mode=dark],[data-theme=dark]){--ov-on:#5a5a60}:root:is([data-mode=light],[data-theme=light]){--ov-on:#fff}
+[data-offline] progress,.ov-one progress{width:100%;height:10px;accent-color:var(--accent,var(--acc))}
+.ov-tag{flex:none!important;display:grid!important;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--fill);font-size:.875rem;line-height:1}</style>`);
+  const loaded = (async () => {
+    const late = new Promise((_, no) => setTimeout(no, 4000));   // iPhones sometimes never answer the first time
+    try { const t = (await Promise.race([db(), late])).transaction('have').objectStore('have'), [ks, vs] = await Promise.all([wait(t.getAllKeys()), wait(t.getAll())]); ks.forEach((k, i) => saved.set(k, vs[i])); } catch { usable = false; }
+    ready = true; folder = navigator.onLine === false && saved.size > 0; paint();
+  })();
+  new MutationObserver(scan).observe(document.body, { childList: true, subtree: true }); scan();
+}
+
+const film = l => VIDEOS[l.id] ? `<div class="film"><b>Lesson video, ${VIDEOS[l.id]}</b><video data-id="${l.id}" data-film="${l.id}" controls playsinline preload="none" poster="v/${l.id}.jpg"><track kind="captions" srclang="en" label="English" src="v/${l.id}.vtt"></video></div>` : '';
 const FILMS = LES.filter(l => VIDEOS[l.id]);
 function videos() {
   const n = FILMS.filter(l => S.vid[l.id]).length;
-  app.innerHTML = `<h1>Video lessons</h1><p class="note">${n} of ${FILMS.length} watched. The videos need internet, but you can download each one.</p>${UNITS.map(u => { const v = FILMS.filter(l => l.u === u); return v.length ? `<h2>${u.name}</h2><ul class="list">${v.map((l, i) => row('#video-' + l.id, `<i class="dot ${S.vid[l.id] ? 'done' : 'todo'}">${S.vid[l.id] ? '✓' : i + 1}</i>`, l.name, S.vid[l.id] ? 'Watched' : '', VIDEOS[l.id])).join('')}</ul>` : ''; }).join('')}`;
+  app.innerHTML = `<h1>Video lessons</h1><p class="note">${n} of ${FILMS.length} watched.</p><div data-offline></div>${UNITS.map(u => { const v = FILMS.filter(l => l.u === u); return v.length ? `<h2>${u.name}</h2><ul class="list">${v.map((l, i) => row('#video-' + l.id, `<i class="dot ${S.vid[l.id] ? 'done' : 'todo'}">${S.vid[l.id] ? '✓' : i + 1}</i>`, l.name, S.vid[l.id] ? 'Watched' : '', VIDEOS[l.id])).join('')}</ul>` : ''; }).join('')}`;
 }
 function video(l) {
   const nx = FILMS[FILMS.indexOf(l) + 1];
@@ -1212,6 +1374,7 @@ function route() {
 }
 addEventListener('hashchange', route);
 route();
+offlineVideos('physics', FILM_FILES);
 sw?.register('sw.js').catch(() => {});
 
 </script>
